@@ -1,0 +1,663 @@
+00:00 And the allegations on social media companies
+are not just selling data to politicians.
+00:05 But even to cause riots.
+00:07 Data of 20 million customers of Big Basket were stolen.
+00:10 They can hear your voice when you talk
+to your friends through your mobile.
+00:15 For some BJP is a threat to the country,
+00:17 for some Congress is a threat.
+00:19 And they are manipulating your decision by
+buying this data, and why am I saying this
+00:23 So in Mayanmar at the time, Anti-Rohingya
+posts on Facebook were viral.
+00:28 When Facebook knew riots were happening due to their post,
+00:31 instead of stopping that content..
+00:33 Tiktok keeps a different version inside China comparative to US.
+00:39 See, we all use social media, Facebook and all.
+00:42 For this we don't have to spend a single rupee.
+00:44 But the owners of these social networking sites are
+maintaining data centres by spending billions of dollars.
+00:49 So that we can upload photos and videos.
+00:52 If we just talk about Facebook, they have 18 data centres,
+00:55 which costs more than 20 billion dollars.
+00:57 Just like this, every social media
+site has to spend billions of dollars.
+01:01 Just then a networking site is able to run.
+01:02 So in today's date when people sell air trapped inside a balloon,
+01:05 why are these people giving it for free?
+01:07 Now you can say, the data we use, they make money out it.
+01:11 And some people believe that even if they
+take our data, we don't have such secret,
+01:15 even if you take email-ids, name, we don't have anything to hide.
+01:19 So see, it's not that simple.
+01:20 Today you will get to know everything in detail.
+01:22 How you are presented with the ad of what you are thinking
+01:26 Why does BMW's ad only goes to that person who can afford it
+01:30 Why not poor people?
+01:31 And how do these political parties connected to this data?
+01:34 Why are they after this data?
+01:35 So we'll discuss all those things.
+01:38 see in today's date, if I tell you to
+name the most expensive thing.
+01:42 Then its one answer would be attention.
+01:44 If you somehow get people's attention,
+then you will have lots of money.
+01:49 There are all of these sports in India,
+01:50 but cricket gets the attention.
+01:52 Because cricket is the most watched.
+01:55 That's why cricket has more money.
+01:56 Even in cricket, the highest attention is of India-Pakistan match.
+01:60 That's why in all of the matches,
+India-Pakistan gets the most money.
+02:04 Whether its a movie, a product, which actor gets more money,
+02:07 everything is decided by the one who has the most attention.
+02:11 If you have a way by which you can grab people's attention,
+02:14 then even you can get rich.
+02:15 Because the products made worldwide, whether good or bad,
+02:18 the company owners don't show off the product door to door.
+02:22 But they show the product where people's attention is.
+02:25 And that's how people get to know about that product.
+02:28 If there's more crowd in one metro
+station and another has scarce crowd
+02:31 then more money has to be spend to
+show the ad where people are more.
+02:35 Now there are many ways to grab this attention game.
+02:40 But since technology has upgraded, social media has come,
+02:43 they've upgraded the whole game a lot.
+02:46 In todays time, you can see, tech billionaires
+are plentiful in the richest person list.
+02:50 YouTube, Twitter, Snapchat, Linkedin, every
+social media platform earns in billions.
+02:55 Mark Zuckerburg of Facebook, Jeff Bezos of Amazon
+Larry Page of Google, Zhang Yiming of Tiktok
+03:00 all of these tech billionaires are the
+most powerful people in todays time.
+03:03 So basically what they did is, gave free
+social networking through their app,
+03:07 gave entertainment for free and gathered people's data.
+03:10 And then controlled people's attention with that data.
+03:13 And played targeted advertisements.
+03:15 In 2023, overall market size of social
+media is going to be 230 billions.
+03:20 Many countries don't even have that much of GDP.
+03:22 When you make an account on a social networking site,
+03:25 then there's a deal between you and that social networking site,
+03:28 and that deal is, you will give your data to the social media site 
+and in exchange they will give you networking and entertainment.
+03:38 During making of account, the small click
+that you do for the terms and conditions,
+03:42 that is like signing a legal agreeement.
+03:44 Which deals with that.
+03:46 Doing this, the social networking site gather the world's data.
+03:50 Make patterns from that data.
+03:52 And observe your habits.
+03:54 And give a platform to advertisers to sell their product.
+03:58 You can understand it like this, you made
+a social networking site of yourself,
+04:02 and gave it for free to the whole Delhi.
+04:05 People are using it and are connecting within Delhi.
+04:07 They are liking, commenting and the
+data is being collected from everywhere.
+04:12 And before making an account, you
+clicked that they can use your data.
+04:16 Like this, you get the data of people in Delhi.
+04:18 Now you picked that data, and you get to know
+using data science and attention engineers,
+04:23 that the people in area of CP in Delhi drink more coffee.
+04:27 And are drinking at a specific time.
+04:28 So what you did is, you went to a big coffee company,
+04:31 you said to the company, there's no use of
+putting ads in TV, newspaper and banners,
+04:36 give me your ads and I will show the
+ad to those who are addicted to coffee.
+04:42 I know their every habit, I have the data
+and there will be more conversion from this
+04:46 there's more conversion than your
+traditional advertisement ways.
+04:50 And the ad given in newspaper is
+read only once or twice in the day,
+04:54 and other time, it sits on the corner somewhere.
+04:56 But a mobile is the closest to a person.
+04:59 If you get into someone's phone, then
+how much more personal can you get?
+05:02 So in this way, that's how a model, an
+upgraded version of advertisement was made.
+05:06 Now you might ask, when we made the Facebook
+account, we just gave name, email, and age.
+05:11 More so, we would give mobile no. for 2 factor authentication.
+05:14 So how these sites get to know so much about us?
+05:16 See when you make an account, you do give your basic details,
+05:20 but what you are liking, which posts you comment,
+05:23 how much time you are active,
+05:24 which days you are not using it,
+05:26 which locations you go to to use them.
+05:28 The image that you post on social media,
+05:30 using its exif data, your gps coordinates are known,
+which camera was used, file size, date, everything.
+05:39 You can try it yourself.
+05:40 Check your image's exif data online.
+05:43 Then you will know how much detail your one picture has.
+05:47 And all these details are saved by the social networking site.
+05:50 These like, share buttons are actually working like trackers,
+05:55 which continuously give your behaviour,
+your information to the social media sites.
+05:59 These likes, comments, by sharing, the
+little data that you give about yourself,
+06:04 if you don't give that to them, you are of no use to them.
+06:07 In that case, these social networking
+sites will not allow you to use them.
+06:12 In 2018, Facebook CEO said in an interview
+that if a user wants their data to be not used,
+06:18 then in that case they have to pay to use this platform.
+06:22 Earlier when you used to login to a website, you
+would have to enter your details repeatedly.
+06:27 That is, logging in to a webiste by entering data, then
+when you again open the site, you have to login again.
+06:32 Everytime when you used to go to a website,
+the website would treat you like a unique user.
+06:36 The webiste wouldn't have a memory of itself,
+06:38 so it would not know whether the person the same as before.
+06:42 Then a man named Montulli brought cookies,
+06:45 today when you go to a website,
+06:47 they ask you to accept cookies.
+06:49 They take your permission.
+06:50 Just as you accept it, the website
+saves your details in the browser.
+06:54 These cookies act like the memory of a website,
+06:57 assume you went to the website of Times of India.
+06:59 Here you accepted cookies.
+07:01 Here all your detail will be saved.
+07:03 Now when you go to the website again,
+the website will remember your detail.
+07:07 This website has your data saved,
+whatever details you have added.
+07:10 Then assume you went to a shopping website,
+there you had to fill out details of your card,
+07:16 then that website will remember that details,
+then there are also third party cookies,
+07:20 where these parties communicate themselves.
+07:22 When you go to website, you can
+see there's a Facebook like button,
+07:25 and when you like, it would land on their Facebook,
+07:28 so those are third party cookies.
+07:30 So that's how they stay connected,
+07:31 and the information is shared with everyone.
+07:33 So with the help of these cookies, the
+information that you give to every website,
+07:37 they track all of these.
+07:39 The website that more people go to, will have
+more attention, more data and more money.
+07:43 That's why websites try to get you to their website.
+07:47 To become their user, so that more of your details gets to them.
+07:50 The more no. of users, the more data and the more money.
+07:53 And when users get to a website once,
+07:56 then this website goes direct to
+advertisers and doesn't show ads,
+07:59 but between these advertisers and websites are Google Adsense,
+08:02 or Facebook Audience Network,
+08:04 or Mircrosoft Advertising.
+08:06 Or Amazon Advertising.
+08:07 Everyone has their own.
+08:09 But their work is the same.
+08:10 They are kind of a middle man.
+08:12 Between website and advertisor.
+08:14 Their work is to put releavant ads
+on the website, and show the users.
+08:18 Now all these things are done through third party cookies.
+08:21 See here I opened Times of India website myself,
+08:23 the ad on the side, if I go to a website of shoes,
+08:27 and search continuously, then the next time I go to the
+Times of India website, then I can get an ad related to shoes.
+08:32 That's how all websites are connected through third party cookies.
+08:36 Now you can say, they are just showing ads,
+08:39 we won't buy from them, we will buy from outside.
+08:40 You can understand the whole thing like this,
+08:42 you decide with your mom and dad to buy shoes for school.
+08:46 And even before you go out, the whole
+market knows that you will buy shoes,
+08:52 and the seller who shows ad by giving more money,
+08:55 through middleman, only their shoes will be shown.
+08:57 So that's the reason, why people's data
+is more valuable than middle east's oil.
+09:02 In 2017 in The Economist, a report was published
+where data was considered more valuable than oil.
+09:08 Now since the data is valuable, hackers attack from different sites,
+09:13 and steal data.
+09:14 For doing identity fraud.
+09:15 Assume you made a profile on Ola or Uber,
+09:18 and attacking their server, hackers steal your data.
+09:21 And after stealing it, hackers either sell the data or do identity fraud.
+09:26 Like in 2021, hackers stole 4.5 million customer data.
+09:31 These guys were maintaining the data for years,
+09:33 by creating user accounts.
+09:35 Hackers came and took all the data.
+09:36 That's how 20 million customer's data of Big Basket was stolen,
+09:41 and was sold to the dark web.
+09:43 And there's a lot of possibility that your email
+id or card details, might have been attacked.
+09:48 So you can check on a website called, haveibeenpawned.com.
+09:51 So you can check on your email id, whether
+the email id has been compromised or not.
+09:56 And this is not a small thing because they also
+do phishing attacks and all after stealing data.
+10:01 The data that has been collected, using this your
+behavior and next actions can be controlled,
+10:07 and this is improving day by day.
+10:09 Using this data, who you are dating,
+10:11 which job offer you have, which insurance you have,
+10:15 who can pay, who cannot pay, who can click on which advertisement,
+10:19 which political party they support, what are
+their religious opinion, which one they will vote.
+10:24 All of these things can be known.
+10:25 I will explain to you, what I am saying.
+10:27 There was a girl in Paris, Juda.
+10:29 So Juda used Tinder after her break up,
+10:32 and when she was using it, she had some
+dissatisfaction about her profile's rating,
+10:36 so she sent a lot of emails to Tinder, for 6 months continuously.
+10:39 To send my data, I want to check
+whether you are doing correctly or not.
+10:43 Europe's data protection law are a little strict,
+10:45 so if you want, you can do that there.
+10:47 So after continuously following up, sending emails,
+10:50 Tinder sent 800 pages of data,
+10:51 using Tinder for just a few days, they
+had collected 800 pages of data.
+10:56 Juda was surprised very much after seeing that data.
+10:58 Because what Juda didn't know about
+herself, Tinder knew more about that.
+11:03 From that data we got to know, how many
+days in the week she was feeling lonely.
+11:08 Which type of guys she likes, during which
+time she was more attracted towards boys.
+11:13 How many messages, sent to which guy.
+11:15 She celebrated New Year alone,
+11:17 what's her music taste, location, likes,
+dislikes, every inch of her detail,
+11:20 was with Tinder.
+11:22 Now you can think, if you get so much detail of someone,
+11:24 then how easy is it to manipulate it.
+11:27 Their political opinion, want them
+to click on certain advertisement,
+11:30 how easy would it be.
+11:30 Even the social media companies have been inquired
+about, they can listen to your voice through the device.
+11:40 Even though it was not proved, but there is an inquiry on this too.
+11:44 The YouTube channel of CNBC, there's a whole
+inquiry, we don't use mobile devices microphone.
+11:50 You should surely see that video.
+11:52 Actually what was happening with people was, whatever
+they were talking about to their friend on the phone.
+11:54 next day, or after few days, a product related
+to that would appear in front of them.
+11:59 Even though this was not proved,
+12:00 but the social media company has improved their game a lot.
+12:05 If the wife is searching washing machine inside the house,
+12:08 then the guy who earns, if its the husband, he
+would be recommended washing machine ad.
+12:14 If he has the same wifi.
+12:15 Browser history, search history, social media
+activity, location, demographic data.
+12:19 Your behavior, the content that you are watching, the products 
+that you are searching can be known with all these details.
+12:27 And according to that you are shown targeted advertisement.
+12:30 And your psychological profiles also get updated.
+12:33 First you liked this, now you like this.
+12:36 And I am taking Facebook again and
+again because Facebook is famous,
+12:40 besides, whenever I talk I am talking about all the platforms.
+12:43 All the social media platforms.
+12:44 Before making an account on social
+media, when you click yes on the terms,
+12:49 after that they get eligible to take your data.
+12:51 That's why terms and conditions
+are made in a very boring manner.
+12:55 Many legal terms are used in it, which requires a lawyer to read it.
+12:59 That is, its very difficult to be read by a normal person.
+13:01 Their platform are very simple to use,
+13:03 so that you get stuck to it.
+13:05 But terms and conditions are like that,
+13:06 a person gets stuck hours trying to read it.
+13:09 That's why people click yes without reading.
+13:10 These terms and condition are intentionally made 20,000 words long,
+13:15 its format is also made intentionally boring.
+13:18 Whether its property agreement or court's document,
+13:21 they are shown like that, so that you don't feel like reading it.
+13:23 In 2017, professor of New York University Jonathan and Annie,
+13:27 made a fake website of namedrop for an experiment.
+13:30 In this they joined 543 students,
+13:34 and made same terms and conditions like social media companies,
+13:39 and intergrated on this app.
+13:40 And in these terms and conditions,
+they added one thing in paragraph 2.3.1,
+13:47 those who click yes on the terms and conditions, their
+first child, will be legally of namedrop's first owner.
+13:53 They did this because they wanted to
+see how many people would say yes.
+13:57 Except 1/4 of the students, everyone else
+clicked yes on the terms and conditions.
+14:03 There have been multiple discussions
+on these terms and conditions,
+14:06 Facebook has said multiple times to make
+strict rules to keep user's data safe.
+14:10 That is, Facebook won't misuse our data,
+Facebook will make strict rules itself for that.
+14:16 That means, every user is alone in this fight for data
+14:20 even the government has is not supportive.
+14:21 You might have seen nowadays, people post, I
+do not give Facebook permission to use my data.
+14:28 That will do nothing, because you have already
+agreed to give the data in the terms and conditions.
+14:33 In 2013, there was a documentary,
+Terms and Conditions may apply.
+14:36 You should see it.
+14:38 They showed how social media
+companies leak your data and misuse it.
+14:42 How they sell it.
+14:43 There's a lot of competition in social media
+companies themselves too over attention.
+14:48 The platform with the most users, there
+will be more activity on that platform,
+14:52 and more attention and more data can be collected.
+14:54 That is, more profit.
+14:56 And after collecting more data, they make patterns from it,
+14:59 so that they can more accurately guess,
+what the next step of the user will be.
+15:02 That's why all of these social media
+companies have the same aim,
+15:05 for which they work day and night, to
+get you stuck however to their app.
+15:09 The owner of Netflix said that Facebook, Google are our competitions,
+15:14 but the market is very big, our greatest
+competition is the person's sleep.
+15:18 Because that's the time, when no algo works on the user.
+15:21 And if you look carefully, every social media
+company hires the best mind, best strategist,
+15:28 and just get them to make you stuck to their app.
+15:32 And they have also been successful for the most part.
+15:34 Earlier you used to go out with your friends,
+15:36 have fun, now you give that time to the mobile.
+15:39 You used to go to the ground to play, now they have that time.
+15:42 Even if there's a line for a minute and you have to wait,
+15:45 then immediately mobile is in everyone's hands.
+15:47 In fact, if there's an ad in the movie hall, mobiles
+will come out and they get that time too.
+15:51 Once you used to think while sitting in the washroom,
+15:53 nowadays they have that time too.
+15:55 People don't even go to washrooms without them.
+15:57 Even the husband wife of today now sit with their own mobiles.
+16:01 So they get that time too.
+16:02 You might have also heard about partners having fight,
+16:05 that they are stuck to the mobile.
+16:06 Many people's boss also get mad because
+their employee are on the mobile.
+16:09 That is, people are betting their foods to know
+what is going to happen in the next reel.
+16:15 And there can be no bigger addiction than this.
+16:17 When you sleep in the day, they just have no code for
+that, else they have world's best attention engineer
+16:24 and got your time and attention on these apps.
+16:27 They won't let you realize, you will open the phone for just a 
+notification and you won't know when you get on reels.
+16:32 You search educational videos on YouTube,
+16:34 to see something useful, and you
+won't know when you reach shorts.
+16:38 If you understand this carefully, some special attention engineer,
+16:41 or some big minded, owners of company,
+16:43 sit in the Silicon Valley of California and decide where
+the attention and interest of billions of people would be.
+16:50 A person's attention is where they create memories from.
+16:55 If someone else has the control on attention too,
+16:57 then that's not our life.
+16:58 Like capitalism left only weekend to live.
+17:03 these will be the memories.
+17:05 By showing the ad and selling the product, even then its alright.
+17:07 But with this data, your social and
+political behavior is also controlled.
+17:11 Using technologies like big data and data mining
+17:14 large amount of data, that is, the behavior of
+a population and their pattern is understood.
+17:19 Then they are shown targeted content.
+17:21 Such content, that the social media
+company's interest get fulfilled.
+17:25 A few years ago, what used to happen is, the
+friend that you used to add in your profile,
+17:28 the creator that you would follow or subscribe,
+17:30 you would be shown only their content.
+17:32 But nowadays, even though you are following anyone,
+17:35 but social media platform would
+recommend you content themselves.
+17:38 If you watch good content, your growth would be good because of it,
+17:41 that is not important for the social media company,
+17:43 what's important is for you to stay on their app.
+17:46 That's why, analyzing you data, that type of content
+is served for you that gets you stuck for longer.
+17:51 The whole content is designed like a casino's slot machine.
+17:54 There's a surprise for you on every scroll.
+17:57 In the hopes of finding something new next time,
+17:59 people spend 4, 5 hours on these apps.
+18:02 Notification is intentionally made red color,
+18:05 if they set it to blue then its not that tempting.
+18:07 So if you keep mobile even besides
+you, and one notification comes,
+18:10 then you just unlock the mobile once,
+18:12 after that their engineer will rest only after getting you on reels.
+18:15 And if you spend 1-2 hours on reels,
+18:18 then there's such a high dopamine release,
+that it gets difficult to focus on other works.
+18:22 Those who read books or students, you will notice
+focus instantly after seeing reels is very difficult.
+18:29 Those things are recommended more which you believe in more.
+18:33 If you are from right wing then you are automatically
+suggested more content from right wing.
+18:38 If you are from left wing, then you are suggest left wing's content mostly.
+18:42 And since, only one side's information is known,
+18:45 people's opinion get more strong due to this.
+18:48 They start to believe that what they think is right.
+18:50 For some BJP is a threat to the country,
+18:52 for some Congress is a threat to the country.
+18:55 There's no middle path.
+18:56 Because the users are getting information
+only that they want to listen to.
+18:59 And when there's a netural platform with some information,
+19:02 when all the users meet there,
+19:04 there is a very strong reaction there, there are fights.
+19:06 And this type of polarisation suits the social media company.
+19:10 If you see, no person comes to Facebook
+to watch outrageous political content.
+19:14 People want to connect to their friends,
+for entertainment or to learn something.
+19:18 But if that's what the users will be given,
+19:20 then they will leave the platform early.
+19:22 That's why the social media company
+doesn't keep your feed calm and compose
+19:26 instead keeps it fast paced and outrageous.
+19:29 Because fake news is interesting,
+conspiracy theory is interesting,
+19:32 but the truth, learning is boring.
+19:35 The data that social media companies have,
+political parties are also very interested in this.
+19:40 And buying this data, they manipulate your decisions.
+19:44 And why am I saying this?
+19:45 Let me show you with an example.
+19:46 In March 2018, The Guardian and
+New York Times published a report,
+19:50 in which they got know that Facebook gave data of 50
+million users to a company called Cambridge Analytics.
+19:56 Now Cambridge Analytic was hired by Donald Trump.
+20:00 And with the help of this data, Cambridge
+made a psychological profile of them,
+20:05 and due to that, they found the no. of supporters of Donald Trump
+and those who just need a little push to support Donald Trump.
+20:13 And when all this data was made,
+after that Donald Trump's content,
+20:17 on a daily basis, day and night, was shown to these users
+20:20 and due to that 87 million people became pro Trump.
+20:24 The data was of 50 million but with the help of this
+data, the people and friends connected with you,
+20:29 even their data was fetched, that's
+why more people were converted.
+20:31 But when that news came out,
+20:33 after that Mark Zuckerburg starts hearing with US
+House of Representatives Financial Services Committee.
+20:39 The whole hearing is on YouTube.
+20:40 You can see it.
+20:41 So for this, Facebook was fined 725 million dollars in 2022.
+20:47 And after that Facebook took full
+page advertisement in US and UK,
+20:52 on the front page and apologised to his users.
+20:55 Like that, Ireland data protection commission,
+fined 1.2 billion euro due to that data.
+21:00 Russia showed content to 126 million people in
+US and manipulated them in 2016 elections.
+21:06 These allegations have also been in India,
+21:08 but you can search, because they have not
+been proved so it's not right to speak about it.
+21:11 And there are not just allegation of selling data to politicians,
+21:15 but allegations to even cause riot.
+21:18 Amnesty International, this is an international NGO.
+21:21 It published a report where it told that
+due to Facebook, riots rose in Myanmar.
+21:25 Actually the Facebook algo promoted
+more engagement posts and videos,
+21:29 it does not matter what the impact on society is.
+21:32 They just care about engagement and profit.
+21:34 So in Myanmar at the time, Anti-Rohingya posts were viral on Facebook.
+21:39 And those were viral too much and Facebook's
+algo were promoting it very much.
+21:43 Due to these posts, many riots were caused,
+21:45 and people also lost lives.
+21:46 The allegation on Facebook is that when they
+knew their posts were causing the riots,
+21:50 then instead of stopping that content,
+why were they promoted more.
+21:53 A whistle blower, Frances, who was an employee of Facebook,
+21:56 she had leaked 10,000 internal document.
+21:59 Then they got to know that Facebook
+already knew about all of this,
+22:02 but even then they were promoting it.
+22:05 A member of Rohingya comittee gave an offical statement,
+22:08 like the rest of the world lived, they wanted to live like that as well,
+22:11 but Facebook shattered our dream.
+22:13 The algos of social media companies are designed in a way
+22:16 where there is more engagement, that
+means like, comments, share are more,
+22:21 it will promote that more.
+22:23 And this engagement is most on
+extreme and outrageous posts.
+22:26 Now if I tweet that Rohit Sharma is a very good player,
+22:29 I like him a lot.
+22:30 On the other hand if I tweet, Rohit Sharma
+is the greatest player of the time
+22:34 there was no one like him, nor will anyone be like him,
+22:36 and those who don't believe it are idiots.
+22:38 Now tell me which post will get more reaction, more 
+engagement, more attention?
+22:43 That's why you will see, those who make far right content,
+22:46 or those who make far left content,
+22:47 they grow more quickly.
+22:48 And it's not like some fishes spoil the pond,
+22:53 but the whole system and algo is designed in a way
+that the dirty fishes are the ones who get rewarded.
+22:58 That's why those who speak hate and
+one sided, quickly get into limelight.
+23:02 Melissa Ryan has been an election strategist,
+23:05 who used to study the strategies of election.
+23:07 She said that the ugly content works more.
+23:10 And the whole algorithm which works according to user activity
+23:13 if some politican or powerful person wants, can easily 
+manipulate it for running computational propaganda.
+23:20 That is, they can viral news favourable to them.
+23:23 Due to which that party will get an advantage,
+23:25 the main part of this is bots.
+23:26 These that you can see in many websites, that reply themselves,
+23:30 if you say, hello, they will reply you themselves,
+23:33 so those are bots, they are not humans.
+23:35 So like this, many lakhs, crores of bots account are created.
+23:38 And running your propaganda using those bots gets very easy.
+23:41 Assume you like cake very much and thought
+you will like all the accounts with cake.
+23:47 Now for that, you have to search
+cake accounts, then see their posts,
+23:53 then you have to like.
+23:54 But instead of that, you can make an account,
+add some automated script into it.
+23:58 Then it will search all the accounts itself and do like, shares, message.
+24:02 And this thing is called bot.
+24:04 So with these bots, if something has
+to be spread about a political party,
+24:07 to tell about a party, this is included with China.
+24:10 So you can message multiple times using these bots.
+24:13 Trend can be run, comments can be made.
+24:16 Which creates an environment.
+24:17 Assume some country wants to get out of
+an environment deal due to some obligation.
+24:21 Then using paid meme pages, and bots account,
+24:23 you can create an environment on
+social media with some sigma music.
+24:27 See these countries themselves have
+been using AC for so many years.
+24:30 And now they are trying to explain to us.
+24:32 So using all of these things, any country's
+people's opinion can be changed.
+24:36 If they are going for war, if you
+want to show some policy is right.
+24:38 So all of these things are used.
+24:39 And this trend is getting dangerous day by day.
+24:42 You can notice, earlier there used
+to be talks about manifesto, policies
+24:46 but now, which politician is popular, which
+politician has the attention is very important.
+24:52 And some countries use these social media sites as tools.
+24:55 To back pedal some countries.
+24:58 You must've heard of ByteDance which
+is a China company, owner of Tiktok.
+25:01 It keeps the version of Tiktok in China
+completely different than in the US.
+25:06 It is right now banned in India, so I will tell by giving US example.
+25:09 The Tiktok that runs in China, if someone
+younger than 14 years uses it,
+25:13 then videos like science experiments, country's culture, are shown.
+25:18 Educational videos come.
+25:19 There is even a limit of 40 minutes per day.
+25:22 But the same Tiktok shows different content in US.
+25:25 And such videos are played there which
+they don't get to learn, they get dumber.
+25:29 And how much of an impact this things has,
+25:30 let me explain to you with an example from a survey.
+25:32 A survey was conducted in US which was published in CNBC.
+25:34 In that maximum children of US wanted to become influencer.
+25:38 And in China, when the same survey was conducted,
+25:40 children there wanted to become astronauts.
+25:42 Now see this video that I have made is
+not to scare you, or to leave social media.
+25:47 This video is made to increase awareness.
+25:50 To tell you the things that are happening,
+25:52 and when the next time data protection bill comes in parliament,
+25:55 you would know how important this bill is.
+25:57 That's why the video is made, and its
+not like showing ads is a bad thing
+26:01 or social media is wrong, there have
+been countless benefits of social media.
+26:05 If I start counting, it would be night. So many.
+26:08 People stay connected, you can contact dozens of people in emergency.
+26:11 There are a lot of benefits.
+26:12 In fact even this content that you are seeing, you are
+seeing it for free because there are ads running on it.
+26:16 Otherwise you'd have to pay.
+26:17 And due to this, many poor people were benefited.
+26:19 Many people learned coding for free.
+26:21 Made their life better.
+26:23 But how it can work in actual and what are its negative sides,
+26:26 how they can be harmful, that is what I have tried to discuss.
+26:29 And I have even tried to bring a solution to this video for you.
+26:33 I tried to search a lot, tried to talk to experts,
+26:35 but the truth is that there's no perfect solution to escape it.
+26:39 You can delete the app, you can leave
+the phone, there are bank apps,
+26:43 transaction, you are doing offline shopping.
+26:45 We are so interconnected that your data will get here or there.
+26:49 So right now the only solution that the
+government brings some good data protection laws
+26:53 that all of these things get in control
+26:55 Thank You!

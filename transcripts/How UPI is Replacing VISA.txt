@@ -1,0 +1,460 @@
+00:00 Generally, when a new technology is introduced
+00:02 Two names—the USA and China—come to mind,
+00:04 But in India when everyone is talking about
+00:06 Block chain and Web 3.
+00:07 Then a UPI system was implemented.
+00:09 The rapid decline in market share of the
+00:11 big corporations like Visa and Mastercard
+00:13 is caused by UPI.
+00:15 Systems like RTGS, NEFT, IMPS and UPI,
+00:19 why are these systems different?
+00:20 why not combine them all into one system?
+00:22 Due to UPI, the toffee-making companies are at loss.
+00:26 Because ever since the UPI has implemented,
+00:27 The practice of retailers giving out toffee
+00:29 instead of change money has been discontinued.
+00:30 If you transfer money from one bank to another,
+00:33 It does not imply that the bank fills up a truck at night
+00:36 and drives the money deposited
+00:37 during the day to another bank.
+00:39 Even after UPI emerged,
+00:40 it became a topic of discussion everywhere
+00:42 from Silicon Valley to Australia.
+00:44 UPI
+00:48 Reserved bank along with the national payment corporation of India.
+00:51 All the 29 banks who had initially opted for UPI,
+00:54 Payments in India last month
+00:58 Whenever we transfer money online,
+01:00 we use NEFT or RTGS or IMPS all these.
+01:04 So the first thing is why is it different?
+01:06 what is the difference between all these systems?
+01:07 What was the weakness in these that
+01:08 led to the creation of UPI?
+01:09 UPI became a topic of discussion everywhere
+01:12 from Silicon Valley to Australia.
+01:15 Whether it is about India being the top in digital transactions.
+01:18 or it is a campaign to advance Digital India.
+01:20 UPI is in talks,
+01:22 The Economic Times even published that
+01:25 the company making toffee is in loss due to UPI.
+01:28 Because ever since UPI is implemented,
+01:30 The practice of retailers giving out toffee
+01:32 instead of change money has been discontinued.
+01:33 This barcode you see in front of the little stalls
+01:36 made UPI a game changer.
+01:38 You will see day after day that who introduced UPI?
+01:41 And there is a line of people taking credit for who made it.
+01:44 But in reality, why was there a need to introduce UPI?
+01:46 and what is UPI doing
+01:49 that is making India's name more well-known?
+01:50 So, let's discuss all these things in detail.
+01:52 if you had to transfer money to someone earlier,
+01:54 either you would give him cash
+01:56 Or used to transfer money by bank.
+01:58 Banks used to maintain big registers,
+01:60 It used to have the folio number
+02:02 where all the transactions of your bank were maintained.
+02:04 And you walked to 3/4 counters to complete your verification.
+02:07 Had to maintain passbook.
+02:09 Minimum account balance also had to be maintained,
+02:11 This was the reason why individuals considered bank
+02:13 transfers as their absolute last option.
+02:15 Those who lived away from home
+02:16 because of job or studies,
+02:17 So, they used to send money through someone
+02:19 or used to use money-order etc.
+02:20 Additionally, there was no way to track whether
+02:22 the funds from government schemes
+02:24 were in fact reaching the intended recipients.
+02:25 small payments were fine,
+02:27 however, the large payment, which was made in lakhs,
+02:29 the government wanted it to be done from the bank.
+02:31 This was the reason that to
+02:32 speed up the entire payment system,
+02:34 RBI developed RTGS payment system from IDRBT.
+02:38 Real Time Gross Settlement.
+02:40 Think of it in such a way that a system was made
+02:42 where people's money was being transferred immediately.
+02:45 without going to the bank.
+02:47 It takes crores to build and maintain such systems,
+02:49 so, this system was only for those people
+02:51 who have to transfer more than 2 lakhs.
+02:53 and do it immediately.
+02:54 And there were some charges per transactions,
+02:57 This is the amount you had to pay to use the RTGS system.
+03:01 This system can be used by any citizen of India
+03:03 and banks can also use it.
+03:04 In the modern day, if you transfer money from one bank to another.
+03:08 Therefore, it does not imply that the bank
+03:09 will put the money that was deposited during the day
+03:12 in a truck and send it to another bank during the night.
+03:14 In this simply numbers are exchanged,
+03:16 When you transfer money,
+03:17 the number in your account is reduced
+03:19 and it gets added to the account of another.
+03:21 Just like we have accounts in banks,
+03:23 similarly all bank accounts are in RBI.
+03:25 You can understand this whole thing
+03:27 in a way like Paytm wallet.
+03:29 In that, no matter how much money we transfer,
+03:31 but the actual money remains with Paytm,
+03:34 Until and Unless, you are withdrawing or transferring the money.
+03:36 there is the same concept between RBI and Bank.
+03:39 The bank can exchange the digits,
+03:42 however, in the final, only the RBI computes.
+03:44 The question is that the numbers are exchanged,
+03:47 but when we withdraw from the cheque or from the ATM,
+03:50 how is that maintained?
+03:51 for that RBI maintains currency chest in different areas
+03:55 and there is cash in it.
+03:57 If banks have more than enough cash,
+03:59 then the bank deposits it in the currency chest.
+04:01 And if the bank needs cash,
+04:03 it takes it from the currency chest.
+04:05 And Currency chest sends daily reports to RBI
+04:07 that how much money is deposited or withdrawn by banks.
+04:10 Let's understand one more thing here,
+04:11 banks like Axis Bank, HDFC, and ICICI,
+04:14 These are in competition with one another.
+04:15 They do not share any data of their customers.
+04:18 neither gives access,
+04:20 After that, if the user of one bank wants
+04:22 to transfer money to the user of another bank,
+04:24 then it happens immediately.
+04:25 So, how it works?
+04:26 Let's look at it with an example,
+04:27 Suppose, you have an account in HDFC Bank
+04:29 and you have to transfer thousand rupees to Axis Bank,
+04:31 So you will request online or by bank
+04:34 That request will go to the system made by RBI,
+04:37 RBI will verify whether there is money in the account
+04:39 of the person sending the money or not
+04:41 and on the other hand, it will also check
+04:43 whether the receiver's account exists or not.
+04:46 As soon as RBI verifies everything,
+04:48 it will transfer the payment.
+04:49 And you will have to pay the transaction charge.
+04:52 The amount you pay per transaction for NEFT or RTGS,
+04:56 they charge for this reason.
+04:57 So, basically RBI acts as a mediator
+04:59 between all these banks.
+05:00 All the banks have competition among themselves
+05:03 but they are confident about RBI.
+05:04 RBI will not leak any detail.
+05:06 Before NEFT and RTGS in India,
+05:08 RBI brought the ECS-Electronic Clearing Service in 1990.
+05:12 It used to be paid in bulk
+05:14 of salary and pension etc.
+05:15 According to the technology at that time,
+05:17 it was fine.
+05:18 But it wasn't that advanced
+05:19 That's why in 2004, RBI brought RTGS for the people.
+05:22 Real Time Gross Settlement.
+05:23 But after this RBI realised very quickly
+05:26 that there should be a payment system
+05:27 for less than 2 lakhs transactions.
+05:29 And in 2005 RBI introduced NEFT.
+05:32 In the payment system, RBI said that there is no limit,
+05:34 the amount of money you have to transfer,
+05:36 if you want to transfer even one rupee,
+05:38 then you can do it.
+05:39 Now there is a lot of costing in doing
+05:40 such small transactions in real time.
+05:42 Therefore a rule has been imposed
+05:43 that the banks will complete the transaction in batches.
+05:46 that means there will be a wait for 30 minutes,
+05:48 whatever NEFT fund transfer request will come to the bank,
+05:51 they will have to be verified and
+05:53 transferred together in the group.
+05:54 Earlier it was one hour but nowadays
+05:56 it gets transferred in 30 minutes.
+05:57 That's why you will notice whenever you do NEFT,
+05:60 the money reaches the account after 30 minutes.
+06:02 NEFT form 48 groups and the transfer the money per day.
+06:05 Although RBI has suggested that there should
+06:07 not be any transaction charges on the savings account,
+06:09 but this is the amount that has to be paid per transaction.
+06:12 Whether it is NEFT or RTGS,
+06:14 earlier all banks used to do transactions in working hours only.
+06:16 Because system wasn't trustful earlier,
+06:18 If there is any issue then it will be
+06:20 resolved within the bank hour
+06:21 But as a system and technology became trustful,
+06:24 it started being transferred 24 hours.
+06:26 But still this payment system was not that handy for the people.
+06:28 The government was aware that
+06:30 if they want to connect people more
+06:31 with the digital payment system,
+06:32 then it should be an easier process.
+06:34 IMPS was introduced in 2010
+06:35 Immediate Payment System
+06:37 With the advent of IMPS, you can now
+06:38 transfer money by pressing the button on your mobile,
+06:42 It has options for less than two lakhs and immediate transfer
+06:45 to use IMPS, your mobile phone and MMID were required,
+06:49 In the payment system of IMPS, your verification
+06:52 is done on the basis of the SIM in your mobile.
+06:54 and the Sim which is linked to your mobile.
+06:57 That is why, you must have noticed that
+06:58 if you put a SIM in your mobile which is not linked to the bank,
+07:01 then you are unable to use mobile banking apps.
+07:04 This architecture is also used in UPI.
+07:06 that we will discuss next
+07:08 Initially, the limit of IMPS fund transfers was 2 lakhs.
+07:11 After that, it was increased to 5 lakhs.
+07:13 The way NEFT and RTGS is run by RBI,
+07:16 IMPS is run by NPCI.
+07:18 NPCI was also made a non-profit company by RBI in 2008.
+07:23 This NPCI has introduced IMPS
+07:25 and NPCI has also introduced UPI.
+07:28 There is an association of many banks in NPCI,
+07:30 earlier it had 10 banks but in 2016
+07:32 13 public sector banks, 15 private banks,
+07:35 one foreign bank, 10 cooperative banks
+07:38 and 7 regional rural banks were added.
+07:41 Whether it is NEFT, RTGS or IMPS,
+07:43 in all these systems, you could transfer money online instantly.
+07:46 But after that bank gets you to add beneficiary
+07:49 When you are transacting for the first time
+07:51 And banks does this so that your security is maintained.
+07:54 After adding the beneficiary,
+07:55 the bank takes time which is called cooling period.
+07:57 In the cooling period, the banks notify
+07:59 you in different ways like SMS or emails
+08:02 So that it can be confirmed that the
+08:04 transaction is being done by the same
+08:06 person who has the account.
+08:07 RTGS is there if you want to transfer more
+08:09 than two lakh payments instantly.
+08:11 If you want to transfer less than that
+08:12 and you can wait for 30 minutes, then you can use NEFT.
+08:15 And if you have to make payment of less than
+08:17 two lakhs immediately and with mobile then use IMPS.
+08:19 But still, people did not have the option
+08:21 to buy goods from direct merchants.
+08:23 had to add a beneficiary to transfer money,
+08:25 it was time consuming,
+08:27 In fact, if you want to transfer money through net banking,
+08:29 then you have to follow multiple steps,
+08:31 you have to wait for OTP
+08:32 And then in 2016, the solution to all these things
+08:34 was brought by NPCI
+08:36 Unified Payment Interface i.e. UPI.
+08:38 UPI was originally brought by Raghuram Ranjan and Dilip Asbe
+08:42 UPI is considered to be the brain chain of these two
+08:45 UPI is the advanced version of IMPS
+08:47 UPI works on the same architecture and technology as IMPS
+08:51 But UPI introduced a single pay virtual
+08:55 payment address instead of sharing
+08:56 the IFSC code or account etc. to transfer money.
+09:01 Now you can do payment transaction
+09:02 from virtual payment address without
+09:04 sharing any of your details
+09:05 Which is called UPI ID.
+09:07 Actually UPI is a QR code based system
+09:10 which not only transfers funds,
+09:11 it is also a merchant payment system
+09:13 in which you can easily buy goods and make payments.
+09:17 Earlier you could not request payment
+09:19 but UPI gives you that option
+09:21 that you can request payment to anyone
+09:23 If he approves it then you get the money
+09:26 You might have this question that
+09:28 Why are these systems RTGS, NEFT, IMPS, or UPI different?
+09:33 Why not put all these together into a single system?
+09:35 Look, all payment systems operate on
+09:37 a completely different architecture from each other.
+09:39 There are crores of users are enrolled
+09:41 and crores of transactions are running live
+09:43 It is not easy to migrate all these
+09:46 and integrate them in one place.
+09:47 Therefore, whenever a major change has to be made,
+09:49 a separate system has to be made.
+09:51 But UPI has still integrated all these
+09:53 payment systems to a large extent.
+09:54 You can link all the bank accounts with the same UPI ID.
+09:59 You can give money to the shopkeeper,
+10:00 you can take it from anyone.
+10:01 Just the mobile number linked to your bank account
+10:04 should be in your mobile.
+10:05 For shopkeepers, UPI's infrastructures cost
+10:08 is less than any other payment system
+10:10 Because only QR code has to be used
+10:12 Earlier the system had to have a machine
+10:14 for swiping the card.
+10:16 But your cost in UPI is almost negligible
+10:19 NPCI wanted the technology of UPI to
+10:21 reach more and more people,
+10:22 the technology of UPI was also given to
+10:24 other apps in a secure manner,
+10:25 like Paytm or Google or Phone pay etc.
+10:28 Before this you must not have seen that
+10:29 the option of RTGS and NEFT was in any app.
+10:32 But UPI's technology integration was allowed
+10:34 and its API was given to third-party apps
+10:37 in a secure way.
+10:38 what happened to BSNL,
+10:40 it should not be in the case of UPI.
+10:41 by offering more cashback on a single app
+10:44 or by applying some other trick
+10:45 All the users of UPI should not go to the same app,
+10:48 so UPI has put a limit that a third party
+10:50 app can keep only 30% of the users
+10:52 on their app through UPI.
+10:53 Now, UPI may be Indian
+10:55 but the product you use using UPI is American
+10:58 companies like Google, Apple, Amazon we use every day
+11:02 But we are their consumers not investors.
+11:05 Due to the correction in the USA stock market,
+11:07 the stocks of these high growth companies
+11:08 are at very low prices
+11:10 This is the best time to invest in USA stocks,
+11:12 Because you can buy in USA stocks fraction
+11:15 and you get the benefit of dollar growth
+11:17 And now you don't need to pay any charge,
+11:19 or commission to invest in USA stocks,
+11:22 because just like me you can use IND Money app
+11:25 There is no account opening fee,
+11:27 zero commission and zero brokerage
+11:29 I am giving you Apple company stock
+11:31 worth $1000 absolutely free
+11:32 in collaboration with IND money on investing in US stocks.
+11:37 All you have to do is download the IND Money App
+11:39 from the description link
+11:40 And when you deposit fund for the first time in USA stocks
+11:43 You will get free Apple stock worth $1000.
+11:47 You can also invest in USA stocks from IND through SIP mode.
+11:50 So, you can download IND Money App
+11:52 by the link provided in the description below,
+11:54 Coming back to the topic.
+11:55 Due to UPI, all the big companies like Visa,
+11:57 Mastercard, their market share is also decreasing very fast.
+12:01 Now, why this is happening?
+12:03 See it was a long time ago when the ATM was introduced
+12:05 The bank whose ATM card was available
+12:07 was then authorized to withdraw
+12:08 money from that particular bank's ATM.
+12:10 If you have an ICICI Bank Debit card,
+12:11 then you can withdraw money from ICICI Bank ATM only
+12:14 Not from any other bank ATM.
+12:16 Whereas the technology of ATM machines and debit cards is the same.
+12:19 Banks could have allow to use ATM cards of different banks as well,
+12:22 but even after that they did not allow to use
+12:24 And they did not allow it because
+12:25 the details of the customer had to be shared among themselves.
+12:29 And if this was the case then their customer
+12:30 details would have gone to their competitors.
+12:33 And the Networking companies found a solution for this,
+12:36 Visa and Mastercard are called networking companies.
+12:39 they stated that every bank in India is at loss
+12:41 a lot of money will have to be spent to built ATM machines
+12:43 So these network companies told the bank
+12:46 that do one thing,
+12:47 do not share the details of the customer among themselves
+12:49 Give us the details
+12:51 Whenever someone use ATM,
+12:52 we will verify its details ourselves
+12:54 As soon as the details are verified,
+12:55 you allow performing each other's ATM transactions.
+12:58 And about the details of the customer,
+13:00 then we will keep them secure.
+13:01 But the network company i.e. Visa and
+13:03 MasterCard charges per transaction money on it.
+13:06 Whether it is a ATM transaction,
+13:08 payment related to merchants.
+13:10 This is called the MDR-Merchant Discount Rate.
+13:12 the government has already made it clear in UPI
+13:14 that there will be no MDR charges in UPI transactions.
+13:18 This is the reason that UPI is rapidly taking
+13:20 down the market for Visa and MasterCard.
+13:23 Just on August 17, 2022, RBI released a discussion paper.
+13:26 the noticed seemed about UPI charging for the transactions,
+13:30 There was a lot of fuss about this
+13:32 But the Finance Ministry put an end to the fear
+13:34 emanating from this working paper of
+13:36 RBI on August 21, 4 days later.
+13:37 The Finance Ministry made a tweet
+13:39 that the government has no intention
+13:41 of levying any charges on UPI.
+13:43 A ₹800 transaction of UPI costs around ₹2.
+13:46 Now, in this case, when UPI transaction is not chargeable at all
+13:49 So the companies and banks with the UPI platform
+13:51 how do they earn money?
+13:52 According to a PWC report
+13:53 "The Remarkable rise of UPI in India"
+13:56 This company is collecting this payment data
+13:58 and then selling them to Telcos and NBFCs
+14:01 in a specific inside group.
+14:03 UPI is growing very fast at the global level as well
+14:05 Whenever you need to transact outside the country
+14:08 so you have to use swift
+14:09 All the banks of the world are connected through this
+14:11 And now people are able to pay outside because of Swift
+14:15 Like in India we use IFSC code
+14:18 Similarly, when payment has to be made outside India,
+14:20 we use the Swift code instead of IFSC code.
+14:23 Recently, in Ukraine and Russia war,
+14:24 the US had banned Swift on Russia.
+14:27 That is, all the banks of Russia were out of the Swift payment system.
+14:30 And because of this, Russia was
+14:32 completely cut off from the international market.
+14:34 People were facing a lot of difficulty in their business,
+14:36 but if UPI is implemented well all over the world
+14:39 So India in will be safe from all things
+14:41 NPCI has started a subsidiary named NPCI
+14:45 International Payments Limited NPIL
+14:46 which has taken UPI to International level.
+14:49 UPI is being implemented in Singapore or Bhutan or Dubai
+14:52 And the vision of India is to operate UPI all over the world.
+14:54 UPI is now being linked to credit cards as well
+14:56 Earlier, if I have UPI then I can go to shop
+14:58 and make payment by scanning QR code
+15:01 But UPI remains linked with Debit card only
+15:04 can't pay you with credit card.
+15:06 Now that UPI will be linked with credit card,
+15:08 I can pay with my credit card as well.
+15:10 With this, the base of UPI will
+15:12 increase further all over India
+15:13 When a new technology is introduced,
+15:15 the name of USA or China comes to mind.
+15:17 But in India, when everyone was talking about
+15:18 Block-chain and Web3
+15:20 an UPI system was implemented,
+15:22 No transaction cost, no middle man,
+15:24 payment is done in 2 to 3 seconds and it's available 24 by 7.
+15:28 Looking at the success of UPI,
+15:29 Google also suggested to the US Government
+15:31 that we should also have a system like UPI.
+15:34 In the US, the Federal Reserve had to bring FedNow
+15:36 for real-time payments inspired by UPI
+15:39 But US is not happy with UPI growth
+15:41 Because Visa, MasterCard and Swift are US based
+15:45 Let us also discuss
+15:46 what are the challenges for UPI?
+15:49 The way UPI transactions are growing so fast,
+15:51 its infrastructure is not growing accordingly.
+15:54 UPI has grown rapidly
+15:56 But there has been no major change in the infrastructure.
+15:59 This has increased the list that the existing infrastructure
+16:01 may not be able to handle the volume of the transaction.
+16:03 Also the problem with UPI is that UPI is a 0% charge policy,
+16:07 So, there isn't any revenue for the banks or payment service provider.
+16:11 So these people are also not promoting it
+16:14 in the way, they promote credit cards and debit cards.
+16:16 Still nothing has been done for accountability of
+16:19 failed transactions in UPI payment system.
+16:20 There is no detailed data on failed transactions and their types.
+16:24 Also it has multiple player involved,
+16:26 Due to this the accountability for the transaction
+16:29 failure is not fixed on any one person.
+16:30 But the good thing is that steps are also being
+16:32 taken to improve the failure rate of the transaction.
+16:34 Like RBI is going to make a Unified Dispute
+16:38 and Issue Revolution UDIRC Management System
+16:40 To address UPI cake failure risk
+16:42 This system will help users to launch
+16:45 complaints and track their resolution.
+16:47 In the last I would like to remind again
+16:48 that by IND money you can also invest in USA stock through SIP mode.
+16:52 So I have given the link in the description box.
+16:54 You can download IND money app.

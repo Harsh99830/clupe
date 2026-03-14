@@ -1,0 +1,172 @@
+00:00 India produces the largest number of movies in the world
+00:02 We make more than 1800 movies in a year
+00:05 Out of these 1800, not all of them get success
+00:08 Only 10 or 15 movies out of them are super hits
+00:11 And if this is the ratio then it is a very risky game
+00:13 Even after that, every year more and more movies are produced in India.
+00:17 What is the reason behind this?
+00:18 In India, the movie we call flop, too make good amount of money
+00:21 It earns profit even before the movie get release
+00:24 So which model is used in Bollywood because of which
+00:27 even a flop film is in profit
+00:28 Especially the movie with big banners
+00:30 And what is the reason that a small film with a good story,
+00:33 script and acting does make money
+00:36 So it is called that in India, people do not like good acting and story
+00:38 Everyone wants something spicy
+00:40 It is not like that
+00:41 A movie like Wednesday is being liked by people very much
+00:43 Then also they are not able to earn money
+00:45 Whereas a movie with a big banner regardless of being good or bad
+00:48 People give money to watch them in the theatres
+00:50 Because the model is implemented in such a systematic way
+00:53 That even though if we don't want but yet we give money
+00:55 to watch a spicy movie in the movie theatres
+00:56 And the movies which have a good story,
+00:58 we watch it on tv or laptops at home
+01:00 See when a movie is made, it is not like that a person invests his all money
+01:04 And lost everything when it gets flop
+01:06 So assume if you want to make a movie, you will need a producer
+01:09 A producer is a man who invests money in a movie
+01:12 A movie is made in four phases
+01:14 And all these four phases require money
+01:17 The first phase is development, in which scriptwriting, story, dialogue are decided
+01:21 The second phase is pre-production, in which shooting,
+01:24 Logistics, location, team, and actors and actresses, all are decided
+01:28 The third phase is production,  in which shooting of a movie and execution is involved
+01:32 The fourth and last phase is post-production,
+01:34 in which editing, visual effects, and sound designing are done
+01:38 The money spent on all these four phases is given by the producer
+01:41 And after spending this much money, a producer needs a distributor
+01:45 These distributors work is to deliver the movie to cinema hall of all parts of India
+01:49 Below distributors are sub-distributors
+01:51 whose zones are divided
+01:53 The distributor of UP West, all the cinema hall of that area will come in his under
+01:57 And whoever will be of the Mumbai,
+01:58 all the cinema hall of that area will come in his under
+02:00 So in this way, a movie is reached to the whole part of India
+02:03 If we remove the sub-distributor for a while,
+02:05 Then as soon as the movie gets completed
+02:07 The agreement is made between the producer and the distributor
+02:09 The producer does not distribute the movie in the cinema hall himself
+02:12 He gives them to the distributors
+02:14 And distributors deliver the movie to the cinema halls
+02:16 When you watch a movie, there are names highlight in the starting
+02:19 Like UTV Motions,  Ultra Media, Eros International, Fox Star Studios
+02:25 These are the names of the distributors
+02:27 If I explain to you with an example
+02:29 Assume a movie is made of a 100 crore
+02:31 Generally, a producer sells the movie to the distributors for 200 crores
+02:33 And he gets out of the game
+02:35 And distributors sell the movie to cinema halls and earn profit
+02:38 This is called Outright Purchase
+02:40 The second case is MG Royalty
+02:42 Which is called minimum guarantee royalty
+02:44 In this case, the distributor purchases the movie from the producer
+02:47 And he has to give a portion out of the amount of profit
+02:49 when he earns more than a certain amount of profit to the producer
+02:51 In some cases, the producer himself becomes the distributors
+02:53 Due to which layer gets eliminated and they earn more profit
+02:56 But the work of distribution is not easy
+02:58 That is why only big banners put their hands in this
+03:00 Like Yashraj, Dharma Productions, Red Chillies
+03:02 You may have seen that big stars do only one or two movies in a year.
+03:08 Whereas small actors do 4 or 5 movies in a year
+03:11 Then also a networth of big stars is much more than a small actor
+03:14 Big stars take a share from the profit rather than taking fees
+03:18 And in a way, a big star in an unsaid communication becomes a co-producer
+03:21 As soon as a movie comes to the distributors
+03:24 Distributors invest a large amount of money in marketing and promotion of the movie
+03:27 And this is a very big difference between a small and a big movie
+03:30 No matter how good a small movie is,  how good is its story
+03:33 But a big banner will make you remember by its intensive marketing
+03:36 That this is the date on which a movie will get released
+03:38 And if you have not watched the movie, then you will lack behind
+03:41 A huge amount is injected into meme pages and Twitter trends
+03:43 That if you don't know about the movie then you will not understand the meme
+03:47 People talk around you, then you get the curiosity of watching the movie
+03:51 For criticizing the movie also you have to watch the movie first
+03:53 And this is the reason whether the movie is good or bad it earns money
+03:57 Everybody enjoyed criticizing The Thugs Of Hindustan
+04:00 The movie is made in 240 crores
+04:03 The total collection of this movie is 371 crore
+04:06 And then also it made a profit of 131 crore
+04:08 In Bollywood, there is the use of advanced technology in many ways
+04:11 Not only CGI and VFX but also analytics
+04:14 To understand what the audience wants to see
+04:16 A hit movie,  which you may have heard called "Shaadi Mein Zaroor Aana"
+04:19 In this movie, data science is used to analyze what the audience wants to watch
+04:23 And these things are used in the movie also
+04:25 In a movie's digital promotion also,  viewership analysis is observed
+04:28 And it also benefitted
+04:30 Its trailer got millions of views in just 5 days
+04:32 Data science in today's world is very important and a necessary technology
+04:36 It is used everywhere
+04:38 It has a wide scope as you have seen
+04:40 And there are many job opportunities also
+04:42 If you are also interested in data science and machine learning
+04:45 Then UPGRAD is an online platform that can help you grow in this field
+04:49 This is a wonderful platform on which along with your job
+04:53 you can take admission in MBA and program like data science
+04:56 UPGRAD provides a globally recognized platform from reputed national
+05:00 And international institutions
+05:01 Like IIT Madras and Bombay, Caltech, Liverpool John Moores university, etc.
+05:06 From which, 5 out of six learners got positive growth
+05:09 according to research by a big consultancy firm
+05:12 Top faculties, industry-ready curriculum, one on one mentorship placement support
+05:16 And many more advantages like this from a course through UPGRAD
+05:19 So utilize this opportunity and check out UPGRAD programs
+05:23 To fast forward your career
+05:24 There is a link in the description box for this, make sure to check out
+05:27 Coming back to the topic
+05:28 A movie is hit or super hit, it is decided by box office collection
+05:32 See the counter on which you buy tickets is called the box office
+05:35 The money which comes from selling the tickets from all the box office
+05:39 Is called box office collection
+05:40 And from that money, the GST tax which goes to the government
+05:43 After that, the money left is called the net collection
+05:47 You may have heard that a movie's net collection went this much
+05:49 Based on the net collection, it is decided if a movie is hit, flop, or super hit
+05:54 A producer not only sells a movie to the distributor
+05:57 but along with that, he sells different types of rights also
+05:59 Like satellite right, meaning that movie will be shown on which tv
+06:04 For that, they get a huge amount of money
+06:06 After that digital rights, music rights, OTT platforms, overseas rights
+06:11 A producer by selling varieties of rights earns a lot of
+06:13 money before the release of the movie
+06:15 When the producer gives the movie to the distributor
+06:17 Then the distributor delivers the movie to the cinema halls through sub-distributors
+06:22 The agreement is made between the owner of the cinema hall and sub-distributor
+06:25 If the theatre is a single screen, then there is a 25/75 percent of ratio in that
+06:29 For example, if a movie collects a net collection of 100 crore
+06:32 Then out of that, 25 crores will be taken by the owner of the cinema theatre
+06:36 And 75 crores will be taken by the sub-distributors
+06:39 But there is a different arrangement for multiplex
+06:41 In multiplex, it is week wise
+06:43 You can understand this in the way in which you live in a house on the rent
+06:47 In the same way, distributors pay the owners of the cinema hall
+06:51 To run the movie in their cinema hall
+06:53 The distribution structure also influences big production houses
+06:56 You may have seen that sometimes the good movies too can not get hit
+07:00 Just like that Wednesday movie was good
+07:01 And it is not like people did not like it
+07:03 People still remember that movie
+07:05 But then also it did not get hit
+07:07 Because its marketing is not done in the way
+07:09 like big banner's marketing is done
+07:10 Every movie has prints
+07:12 If India has 10 thousand cinema halls
+07:14 So when a big movie gets released
+07:15 then 7 to 8 thousand cinema hall is taken by a big movie
+07:18 When the small movie does not reach the people.
+07:19 Then how it will be hit
+07:20 It is decided from the beginning of the big banner
+07:22 That this hero's movie will be released on Eid
+07:25 On Diwali, this hero's movie will get released
+07:26 So it does not have much scope for the small movie
+07:28 The good thing is that due to OTT platforms these things are getting changed
+07:32 Talented people get the opportunity
+07:33 And independent creators are more visible
+07:35 At last, I would like to add one more thing
+07:37 As we have seen that there is scope for data science almost everywhere
+07:40 Just like this, make sure to check out UPGRAD for more future forwarded courses
