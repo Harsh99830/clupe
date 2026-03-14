@@ -25,6 +25,21 @@
             z-index: 0;
         }
 
+        /* Grid background */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.12) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.12) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
+        }
+
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background: var(--bg-main);
@@ -87,16 +102,16 @@
         /* LEFT */
         .hero-text {
             flex: 0 0 auto;
-            max-width: 460px;
+            max-width: 440px;
             z-index: 2;
             position: relative;
             margin-top: -80px;
         }
         .hero-text h1 {
-            font-size: clamp(2.6rem, 4.2vw, 3.8rem);
-            line-height: 1.07;
+            font-size: clamp(2.4rem, 3.5vw, 3.4rem);
+            line-height: 1.1;
             font-weight: 900;
-            letter-spacing: -1.5px;
+            letter-spacing: -1px;
             color: #666666;
             margin-bottom: 2.2rem;
         }
@@ -150,13 +165,14 @@
         .hero-visual {
             flex: 1;
             display: flex;
-            justify-content: center;
+            justify-content: flex-end;
             align-items: center;
+            padding-right: 4%;
         }
 
         .orbit-system {
             position: relative;
-            width: 500px; height: 500px;
+            width: 520px; height: 520px;
         }
 
         /* Static rings */
@@ -166,9 +182,9 @@
             border-radius: 50%;
             border: 3px solid rgba(255,255,255,0.4);
         }
-        .r1 { width: 200px; height: 200px; }
-        .r2 { width: 360px; height: 360px; }
-        .r3 { width: 500px; height: 500px; border-color: rgba(255,255,255,0.25); }
+        .r1 { width: 210px; height: 210px; }
+        .r2 { width: 370px; height: 370px; }
+        .r3 { width: 515px; height: 515px; border-color: rgba(255,255,255,0.25); }
 
         /* Center stat */
         .center-stat {
@@ -268,18 +284,20 @@
         }
 
         .pricing-card {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(0,0,0,0.35);
+            border: 1px solid rgba(255,255,255,0.08);
             border-radius: 16px;
             padding: 2.5rem;
             text-align: center;
-            backdrop-filter: blur(10px);
-            transition: transform 0.3s, box-shadow 0.3s;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: transform 0.3s, background 0.2s, box-shadow 0.3s;
         }
 
         .pricing-card:hover {
+            background: rgba(0,0,0,0.5);
             transform: translateY(-5px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
         }
 
         .pricing-card h3 {
@@ -292,7 +310,10 @@
         .pricing-card .price {
             font-size: 3rem;
             font-weight: 900;
-            color: #6d28d9;
+            background: linear-gradient(135deg, #e9d5ff, #a78bfa, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
             margin-bottom: 0.5rem;
         }
 
@@ -338,10 +359,11 @@
         }
 
         .pricing-card.featured {
-            background: rgba(167, 139, 250, 0.1);
-            border-color: #a78bfa;
+            background: rgba(0,0,0,0.4);
+            border-color: rgba(167,139,250,0.5);
             transform: scale(1.05);
             position: relative;
+            box-shadow: 0 0 32px rgba(124,58,237,0.15);
         }
 
         .pricing-card.featured::before {
@@ -394,8 +416,7 @@
     <!-- HERO -->
     <main class="hero">
         <div class="hero-text">
-            <h1>Find Any Video Moment You Thought Was Lost –
-                <span>Now In Seconds!</span>
+            <h1>Find Any Video Moment<br/>You Thought Was Lost –<br/><span>Now In Seconds!</span>
             </h1>
             <a href="index.html" class="start-btn">
                 Start Searching
@@ -430,7 +451,7 @@
 
         <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:transparent;border:none;border-radius:20px;overflow:hidden;width:100%;max-width:1100px;">
 
-            <div style="background:rgba(255,255,255,0.06);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+            <div style="background:rgba(0,0,0,0.5);backdrop-filter:blur(24px);border:1px solid rgba(192,132,252,0.22);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;box-shadow:0 0 0 1px rgba(192,132,252,0.06);" onmouseover="this.style.background='rgba(0,0,0,0.65)'" onmouseout="this.style.background='rgba(0,0,0,0.5)'">
                 <div style="font-size:3rem;font-weight:900;color:rgba(192,132,252,0.75);line-height:1;margin-bottom:20px;letter-spacing:-2px;">01</div>
                 <div style="width:44px;height:44px;border-radius:12px;background:rgba(124,58,237,0.45);border:1px solid rgba(167,139,250,0.4);display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e9d5ff" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
@@ -439,7 +460,7 @@
                 <div style="font-size:0.875rem;color:rgba(255,255,255,0.6);line-height:1.65;">Type any question in plain language. No special syntax needed — just ask naturally.</div>
             </div>
 
-            <div style="background:rgba(255,255,255,0.06);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+            <div style="background:rgba(0,0,0,0.5);backdrop-filter:blur(24px);border:1px solid rgba(192,132,252,0.22);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;box-shadow:0 0 0 1px rgba(192,132,252,0.06);" onmouseover="this.style.background='rgba(0,0,0,0.65)'" onmouseout="this.style.background='rgba(0,0,0,0.5)'">
                 <div style="font-size:3rem;font-weight:900;color:rgba(192,132,252,0.75);line-height:1;margin-bottom:20px;letter-spacing:-2px;">02</div>
                 <div style="width:44px;height:44px;border-radius:12px;background:rgba(59,130,246,0.45);border:1px solid rgba(147,197,253,0.4);display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#bfdbfe" stroke-width="2" stroke-linecap="round"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 0 6h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1 0-6h1V6a4 4 0 0 1 4-4z"/></svg>
@@ -448,7 +469,7 @@
                 <div style="font-size:0.875rem;color:rgba(255,255,255,0.6);line-height:1.65;">OpenAI converts your question into a high-dimensional semantic meaning vector.</div>
             </div>
 
-            <div style="background:rgba(255,255,255,0.06);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+            <div style="background:rgba(0,0,0,0.5);backdrop-filter:blur(24px);border:1px solid rgba(192,132,252,0.22);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;box-shadow:0 0 0 1px rgba(192,132,252,0.06);" onmouseover="this.style.background='rgba(0,0,0,0.65)'" onmouseout="this.style.background='rgba(0,0,0,0.5)'">
                 <div style="font-size:3rem;font-weight:900;color:rgba(192,132,252,0.75);line-height:1;margin-bottom:20px;letter-spacing:-2px;">03</div>
                 <div style="width:44px;height:44px;border-radius:12px;background:rgba(16,185,129,0.45);border:1px solid rgba(110,231,183,0.4);display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a7f3d0" stroke-width="2" stroke-linecap="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
@@ -457,7 +478,7 @@
                 <div style="font-size:0.875rem;color:rgba(255,255,255,0.6);line-height:1.65;">ChromaDB finds the closest transcript chunks across your entire video library by cosine similarity.</div>
             </div>
 
-            <div style="background:rgba(255,255,255,0.06);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='rgba(255,255,255,0.06)'">
+            <div style="background:rgba(0,0,0,0.5);backdrop-filter:blur(24px);border:1px solid rgba(192,132,252,0.22);padding:36px 28px;transition:background 0.2s;border-radius:16px;margin:6px;box-shadow:0 0 0 1px rgba(192,132,252,0.06);" onmouseover="this.style.background='rgba(0,0,0,0.65)'" onmouseout="this.style.background='rgba(0,0,0,0.5)'">
                 <div style="font-size:3rem;font-weight:900;color:rgba(192,132,252,0.75);line-height:1;margin-bottom:20px;letter-spacing:-2px;">04</div>
                 <div style="width:44px;height:44px;border-radius:12px;background:rgba(245,158,11,0.45);border:1px solid rgba(251,191,36,0.4);display:flex;align-items:center;justify-content:center;margin-bottom:16px;">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
@@ -629,8 +650,10 @@ const items = [
 ];
 
 // Speed: inner ring = 20s per revolution, outer = 35s (reverse)
-const INNER_DUR = 20; // seconds
+const INNER_DUR = 20;
 const OUTER_DUR = 35;
+const INNER_R = 105; // matches r1 half = 105px
+const OUTER_R = 185; // matches r2 half = 185px
 
 // Create DOM nodes
 const nodes = items.map(item => {
@@ -653,8 +676,9 @@ function frame(now) {
     const angle = node.a + t * speed;               // current angle
     const rad   = angle * Math.PI / 180;
 
-    const x = Math.cos(rad) * node.r;
-    const y = Math.sin(rad) * node.r;
+    const actualR = node.r < 150 ? INNER_R : OUTER_R;
+    const x = Math.cos(rad) * actualR;
+    const y = Math.sin(rad) * actualR;
 
     // Position on circle + counter-rotate the child so it stays upright
     node.el.style.transform = `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`;
