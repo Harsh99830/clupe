@@ -47,7 +47,8 @@ class ClupeSearch:
 
         where = {"video_title": {"$eq": video_title}} if video_title else None
 
-        fetch_n = min(self.top_k, self.collection.count())
+        # Fetch more candidates than needed so filtering doesn't leave us empty
+        fetch_n = min(self.top_k * 3, self.collection.count())
         if fetch_n == 0:
             return []
 
@@ -58,14 +59,20 @@ class ClupeSearch:
             include=["documents", "metadatas", "distances"]
         )
 
+        # Threshold — 0.40 filters junk but always returns the best match
+        MIN_SCORE = 0.40
+
         output = []
         for doc, meta, dist in zip(
             results["documents"][0],
             results["metadatas"][0],
             results["distances"][0]
         ):
+            score = round(1 - dist, 4)
+            if score < MIN_SCORE:
+                continue   # skip weak matches
             output.append({
-                "score":       round(1 - dist, 4),   # cosine similarity, 1.0 = perfect match
+                "score":       score,
                 "video_title": meta["video_title"],
                 "start_sec":   meta["start_sec"],
                 "end_sec":     meta["end_sec"],
@@ -75,7 +82,32 @@ class ClupeSearch:
                 "text":        doc,
             })
 
-        return output
+        # Fallback — if nothing passed threshold, force-include the single best result
+        if not output and results["documents"][0]:
+            doc  = results["documents"][0][0]
+            meta = results["metadatas"][0][0]
+            dist = results["distances"][0][0]
+            output.append({
+                "score":       round(1 - dist, 4),
+                "video_title": meta["video_title"],
+                "start_sec":   meta["start_sec"],
+                "end_sec":     meta["end_sec"],
+                "start_label": meta["start_label"],
+                "end_label":   meta["end_label"],
+                "chunk_index": meta["chunk_index"],
+                "text":        doc,
+            })
+
+        # Deduplicate — keep only the best chunk per video title
+        seen_videos = {}
+        for item in output:
+            vt = item['video_title']
+            if vt not in seen_videos or item['score'] > seen_videos[vt]['score']:
+                seen_videos[vt] = item
+
+        # Sort by score descending, return top 3 unique videos
+        unique = sorted(seen_videos.values(), key=lambda x: x['score'], reverse=True)
+        return unique[:3]
 
     def list_videos(self) -> list[str]:
         results = self.collection.get(include=["metadatas"])

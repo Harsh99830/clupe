@@ -69,8 +69,28 @@
   /* MAIN */
   .main { flex: 1; display: flex; flex-direction: column; height: 100%; overflow: hidden; min-width: 0; }
 
+  /* CONTENT SPLIT — results left, player right */
+  .content-split { flex: 1; display: flex; overflow: hidden; min-height: 0; }
+
+  /* LEFT PANEL — results */
+  .results-panel { width: 380px; flex-shrink: 0; border-right: 1px solid var(--border); display: flex; flex-direction: column; overflow: hidden; }
+  .results-panel.full-width { width: 100%; border-right: none; }
+
+  /* RIGHT PANEL — video player */
+  .player-panel { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--surface); position: relative; overflow: hidden; }
+  .player-panel.hidden { display: none; }
+  .player-empty { display: flex; flex-direction: column; align-items: center; gap: 12px; color: var(--muted2); }
+  .player-empty svg { opacity: 0.3; }
+  .player-empty p { font-size: 13px; }
+  .player-iframe-wrap { width: 100%; height: 100%; position: relative; }
+  .player-iframe-wrap iframe { width: 100%; height: 100%; border: none; display: block; }
+  .player-close { position: absolute; top: 12px; right: 12px; z-index: 10; width: 32px; height: 32px; border-radius: 50%; background: rgba(0,0,0,0.6); border: 1px solid var(--border2); color: var(--text); font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.15s; }
+  .player-close:hover { background: rgba(239,68,68,0.7); }
+
   /* RESULTS AREA */
   .results-area { flex: 1; overflow-y: auto; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; min-height: 0; }
+  /* Grid only for the result cards — not the whole area */
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
   .results-area::-webkit-scrollbar { width: 3px; }
   .results-area::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
 
@@ -90,39 +110,39 @@
   .answer-tag { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-g); background: rgba(124,58,237,0.15); padding: 3px 8px; border-radius: 4px; }
   .answer-model { font-size: 11px; color: var(--muted); margin-left: auto; }
   .answer-text { font-size: 13px; line-height: 1.8; color: rgba(250,250,250,0.88); white-space: pre-wrap; }
-
-  /* SECTION LABEL */
   .section-label { font-size: 11px; color: var(--muted); display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
   .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
 
-  /* RESULT CARD — horizontal layout */
-  .result-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; flex-shrink: 0; display: flex; align-items: stretch; transition: border-color 0.15s; }
+  /* RESULT CARD — vertical: video top, info bottom */
+  .result-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; flex-shrink: 0; display: flex; flex-direction: column; transition: border-color 0.15s; }
   .result-card:hover { border-color: var(--border2); }
 
-  /* Thumbnail */
-  .result-left { padding: 12px 0 12px 12px; flex-shrink: 0; }
-  .video-thumb-wrap { position: relative; width: 160px; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; background: #111; cursor: pointer; flex-shrink: 0; }
+  /* TOP — thumbnail / inline player */
+  .result-left { width: 100%; flex-shrink: 0; }
+  .video-thumb-wrap { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #111; cursor: pointer; }
   .video-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.85; transition: opacity 0.2s; }
   .video-thumb-wrap:hover img { opacity: 1; }
-  .thumb-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.22); transition: background 0.2s; }
-  .video-thumb-wrap:hover .thumb-play { background: rgba(0,0,0,0.05); }
-  .thumb-play-btn { width: 32px; height: 32px; border-radius: 50%; background: rgba(124,58,237,0.9); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(124,58,237,0.5); transition: transform 0.15s; }
+  .thumb-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.3); transition: background 0.2s; }
+  .video-thumb-wrap:hover .thumb-play { background: rgba(0,0,0,0.1); }
+  .thumb-play-btn { width: 48px; height: 48px; border-radius: 50%; background: rgba(124,58,237,0.9); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 16px rgba(124,58,237,0.6); transition: transform 0.15s; }
   .video-thumb-wrap:hover .thumb-play-btn { transform: scale(1.1); }
-  .ts-overlay { position: absolute; bottom: 5px; left: 5px; background: rgba(0,0,0,0.82); backdrop-filter: blur(4px); border-radius: 4px; padding: 2px 6px; font-family: 'Syne', sans-serif; font-size: 10px; font-weight: 700; color: #fff; pointer-events: none; z-index: 2; }
+  .ts-overlay { position: absolute; bottom: 8px; left: 8px; background: rgba(0,0,0,0.82); backdrop-filter: blur(4px); border-radius: 4px; padding: 3px 8px; font-family: 'Syne', sans-serif; font-size: 11px; font-weight: 700; color: #fff; pointer-events: none; z-index: 2; }
 
-  /* Score badge — inline in meta row, NOT on thumbnail */
+  /* Score badge */
   .score-badge { display: inline-block; border-radius: 4px; padding: 1px 6px; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; vertical-align: middle; }
   .score-high { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
   .score-mid  { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(245,158,11,0.3); }
   .score-low  { background: rgba(239,68,68,0.15);  color: #f87171; border: 1px solid rgba(239,68,68,0.3); }
 
-  /* Right info panel */
-  .result-right { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 12px 14px; }
+  /* BOTTOM — info */
+  .result-right { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 12px 14px; border-top: 1px solid var(--border); }
   .result-meta-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
   .result-title-text { font-size: 13px; font-weight: 600; color: var(--text); line-height: 1.35; }
   .result-ts-label { font-size: 11px; color: var(--muted); font-family: 'Syne', sans-serif; font-weight: 600; white-space: nowrap; flex-shrink: 0; display: flex; align-items: center; gap: 5px; }
   .result-ts-time { color: var(--accent-g); }
-  .result-transcript { font-size: 12px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .result-transcript { font-size: 12px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .play-btn-large { display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 9px 16px; font-family: 'Syne', sans-serif; font-size: 12px; font-weight: 700; cursor: pointer; transition: background 0.15s; width: 100%; }
+  .play-btn-large:hover { background: var(--accent-l); }
   .result-footer { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 
   /* BUTTONS */
@@ -155,6 +175,15 @@
   .loading-step.active { color: var(--accent-g); opacity: 1; }
   .empty-state { text-align: center; padding: 40px; color: var(--muted); font-size: 14px; }
 
+  @keyframes modal-fade-in {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+  @keyframes modal-scale-in {
+    from { transform: scale(0.88); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+  }
+
   /* TOAST */
   .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--card); border: 1px solid var(--border2); border-radius: 10px; padding: 12px 20px; font-size: 13px; color: var(--text); transition: transform 0.3s; z-index: 100; white-space: nowrap; }
   .toast.show { transform: translateX(-50%) translateY(0); }
@@ -185,8 +214,11 @@
   </aside>
 
   <div class="main">
-    <div class="results-area" id="results-area">
-      <div class="hero">
+    <div class="content-split">
+      <!-- LEFT: results panel -->
+      <div class="results-panel full-width" id="results-panel">
+        <div class="results-area" id="results-area">
+          <div class="hero">
         <div class="hero-icon">&#128269;</div>
         <h1>Ask anything about your<br/><span>video library</span></h1>
         <p>Clupe finds the exact moment in your videos and shows you exactly where to watch it.</p>
@@ -201,7 +233,20 @@
           <span class="chip" onclick="useChip(this)">How did Dubai get so rich?</span>
         </div>
       </div>
-    </div>
+    </div><!-- end results-area -->
+    </div><!-- end results-panel -->
+
+      <!-- RIGHT: video player panel -->
+      <div class="player-panel hidden" id="player-panel">
+        <button class="player-close" onclick="closePlayer()">&#x2715;</button>
+        <div id="player-content" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
+          <div class="player-empty">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5,3 19,12 5,21"/></svg>
+            <p>Click play on any result</p>
+          </div>
+        </div>
+      </div>
+    </div><!-- end content-split -->
 
     <div class="searchbar-wrap">
       <div class="filter-row" id="filter-row" style="display:none">
@@ -220,8 +265,8 @@
         </button>
       </div>
     </div>
-  </div>
-</div>
+  </div><!-- end main -->
+</div><!-- end layout -->
 
 <div class="toast" id="toast"></div>
 
@@ -289,6 +334,42 @@ function clearFilter() {
 function openResult(idx) {
   const url = ytUrls[idx];
   if (url) window.open(url, '_blank', 'noopener');
+}
+
+function playInline(idx) {
+  const embedUrl = ytUrls['embed_' + idx];
+  if (!embedUrl) { openResult(idx); return; }
+
+  // Show player panel on the right
+  const panel     = document.getElementById('player-panel');
+  const content   = document.getElementById('player-content');
+  const resPanel  = document.getElementById('results-panel');
+
+  panel.classList.remove('hidden');
+  resPanel.classList.remove('full-width');
+
+  content.innerHTML = `<iframe
+    src="${embedUrl}"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+    style="width:100%;height:100%;display:block;border:none;"
+  ></iframe>`;
+}
+
+function closePlayer() {
+  const panel    = document.getElementById('player-panel');
+  const content  = document.getElementById('player-content');
+  const resPanel = document.getElementById('results-panel');
+
+  // Stop video by clearing src
+  content.innerHTML = `<div class="player-empty">
+    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5,3 19,12 5,21"/></svg>
+    <p>Click play on any result</p>
+  </div>`;
+
+  panel.classList.add('hidden');
+  resPanel.classList.add('full-width');
 }
 
 function filterByResult(idx) {
@@ -370,6 +451,7 @@ function renderResults(question, data) {
 
   if (results && results.length) {
     html += `<div class="section-label">${results.length} relevant clip${results.length !== 1 ? 's' : ''} found</div>`;
+    html += `<div class="results-grid">`;
 
     results.forEach((r, i) => {
       const sc = r.score > 0.7 ? 'score-high' : r.score > 0.5 ? 'score-mid' : 'score-low';
@@ -379,13 +461,19 @@ function renderResults(question, data) {
       ytUrls[i] = r.youtube_url || '';
       ytUrls['title_' + i] = r.video_title || '';
 
-      // Thumbnail — use background-image so no "unavailable" text ever shows
-      const thumbId = r.youtube_id || '';
-      const bgStyle = thumbId
+      // Thumbnail — click swaps to inline YouTube embed
+      const thumbId  = r.youtube_id || '';
+      const startSec = r.start_sec  || 0;
+      const bgStyle  = thumbId
         ? `background-image:url('https://img.youtube.com/vi/${thumbId}/mqdefault.jpg');background-size:cover;background-position:center;`
         : 'background:#1a1a1f;';
 
-      const thumbHtml = `<div class="video-thumb-wrap" style="${bgStyle}" onclick="openResult(${i})">
+      // Store embed URL for inline play
+      ytUrls['embed_' + i] = thumbId
+        ? `https://www.youtube.com/embed/${thumbId}?start=${startSec}&autoplay=1&rel=0&modestbranding=1`
+        : '';
+
+      const thumbHtml = `<div class="video-thumb-wrap" id="thumb-${i}" style="${bgStyle}" onclick="playInline(${i})">
           <div class="thumb-play">
             <div class="thumb-play-btn">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
@@ -406,9 +494,14 @@ function renderResults(question, data) {
               </div>
             </div>
             <div class="result-transcript">${escHtml(r.text)}</div>
+            <button class="play-btn-large" onclick="playInline(${i})">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+              Watch at ${r.start_label}
+            </button>
           </div>
         </div>`;
-    });
+        });
+        html += `</div>`; // close results-grid
   } else {
     html += `<div class="empty-state">No matching segments found. Try rephrasing your question.</div>`;
   }
