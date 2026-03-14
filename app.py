@@ -2,17 +2,52 @@
 app.py (v3 — serves index.html so YouTube embeds work)
 """
 
-import json
-from pathlib import Path
-from flask import Flask, request, jsonify, send_from_directory
-from flask_cors import CORS
-from search import ClupeSearch
-from answerer import get_answer
+import sys
+import traceback
+
+print("Step 1: Python started", flush=True)
+
+try:
+    import json
+    print("Step 2: json ok", flush=True)
+    from pathlib import Path
+    print("Step 3: pathlib ok", flush=True)
+    from flask import Flask, request, jsonify, send_from_directory
+    print("Step 4: flask ok", flush=True)
+    from flask_cors import CORS
+    print("Step 5: flask_cors ok", flush=True)
+except Exception as e:
+    print(f"\n❌ IMPORT ERROR (flask): {e}")
+    traceback.print_exc()
+    sys.exit(1)
+
+try:
+    from search import ClupeSearch
+    print("Step 6: search ok", flush=True)
+except Exception as e:
+    print(f"\n❌ IMPORT ERROR (search): {e}")
+    traceback.print_exc()
+    sys.exit(1)
+
+try:
+    from answerer import get_answer
+    print("Step 7: answerer ok", flush=True)
+except Exception as e:
+    print(f"\n❌ IMPORT ERROR (answerer): {e}")
+    traceback.print_exc()
+    sys.exit(1)
 
 app = Flask(__name__, static_folder='.', static_url_path='')
 CORS(app)
+print("Step 8: Flask app created", flush=True)
 
-searcher = ClupeSearch(top_k=5)
+try:
+    searcher = ClupeSearch(top_k=5)
+    print("Step 9: ClupeSearch ready", flush=True)
+except Exception as e:
+    print(f"\n❌ SEARCHER ERROR: {e}")
+    traceback.print_exc()
+    searcher = None
 
 # Load video URL map
 URLS_PATH  = Path(__file__).parent / "video_urls.json"
@@ -20,6 +55,7 @@ VIDEO_URLS = {}
 if URLS_PATH.exists():
     with open(URLS_PATH, "r") as f:
         VIDEO_URLS = json.load(f)
+print(f"Step 10: Loaded {len(VIDEO_URLS)} video URLs", flush=True)
 
 
 def get_youtube_id(url: str) -> str:
@@ -36,7 +72,6 @@ def get_youtube_id(url: str) -> str:
 
 @app.route("/")
 def index():
-    """Serve the frontend HTML — must be served via HTTP for YouTube embeds to work."""
     return send_from_directory('.', 'index.html')
 
 
@@ -85,7 +120,29 @@ def health():
     return jsonify({"status": "ok", "total_chunks": searcher.total_chunks()})
 
 
+@app.route("/api/thumbnail/<video_id>")
+def thumbnail(video_id):
+    """Proxy YouTube thumbnail to avoid CORS/referrer issues on localhost."""
+    import urllib.request
+    url = f"https://img.youtube.com/vi/{video_id}/mqdefault.jpg"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            data = resp.read()
+        from flask import Response
+        return Response(data, content_type="image/jpeg",
+                        headers={"Cache-Control": "public, max-age=86400"})
+    except Exception:
+        # Return a 1x1 transparent placeholder
+        from flask import Response
+        import base64
+        placeholder = base64.b64decode(
+            "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="
+        )
+        return Response(placeholder, content_type="image/png")
+
+
 if __name__ == "__main__":
-    print("🚀  Clupe running at http://localhost:5050")
-    print("    Open this URL in your browser — do NOT open index.html directly")
+    print("\n🚀  Clupe running at http://localhost:5050")
+    print("    Open this URL in your browser — do NOT open index.html directly\n")
     app.run(debug=True, port=5050)

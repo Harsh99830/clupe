@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Clupe</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --black:   #000;
+  --surface: #0a0a0a;
+  --border:  rgba(139,92,246,0.15);
+  --purple:  #7c3aed;
+  --light:   #a78bfa;
+  --dim:     #6d28d9;
+  --text:    #c4b5fd;
+  --muted:   #7c3aed;
+  --faint:   #4c1d95;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--black);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center;
+  padding: 0 48px; height: 60px;
+  border-bottom: 1px solid var(--border);
+  background: #000;
+}
+.logo {
+  font-family: 'Syne', sans-serif;
+  font-size: 20px; font-weight: 800;
+  color: var(--light);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  margin-right: auto;
+}
+.nav-link {
+  font-size: 13px; color: var(--muted);
+  text-decoration: none;
+  padding: 6px 14px; border-radius: 8px;
+  transition: color 0.15s;
+}
+.nav-link:hover { color: var(--light); }
+.nav-btn {
+  margin-left: 16px;
+  font-size: 13px; font-weight: 600;
+  color: var(--black);
+  background: var(--purple);
+  text-decoration: none;
+  padding: 8px 20px; border-radius: 8px;
+  transition: background 0.15s;
+  font-family: 'Syne', sans-serif;
+}
+.nav-btn:hover { background: var(--light); }
+
+/* ── HERO ── */
+.hero {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 100px 48px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.hero-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: var(--light);
+  margin-bottom: 20px;
+}
+.hero-title em {
+  font-style: normal;
+  color: var(--purple);
+}
+.hero-body {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--muted);
+  margin-bottom: 36px;
+  max-width: 380px;
+}
+.hero-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--purple);
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+  font-size: 14px; font-weight: 700;
+  padding: 13px 28px; border-radius: 10px;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.hero-cta:hover { background: var(--light); color: #000; }
+.hero-cta svg { transition: transform 0.15s; }
+.hero-cta:hover svg { transform: translateX(3px); }
+
+/* ── DEMO CARD ── */
+.demo {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.demo-bar {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 8px;
+}
+.demo-dots { display: flex; gap: 5px; }
+.demo-dots span { width: 9px; height: 9px; border-radius: 50%; }
+.dot-r { background: #ff5f57; }
+.dot-y { background: #febc2e; }
+.dot-g { background: #28c840; }
+.demo-bar-title { font-size: 11px; color: var(--faint); margin-left: 2px; }
+.demo-body { padding: 20px; }
+.demo-q {
+  font-size: 12px; color: var(--light);
+  background: rgba(124,58,237,0.08);
+  border: 1px solid rgba(124,58,237,0.2);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  display: flex; align-items: center; gap: 8px;
+}
+.demo-rows { display: flex; flex-direction: column; gap: 8px; }
+.demo-row {
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(124,58,237,0.04);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.demo-icon {
+  width: 32px; height: 32px; border-radius: 6px;
+  background: rgba(124,58,237,0.12);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; flex-shrink: 0;
+}
+.demo-info { flex: 1; min-width: 0; }
+.demo-vtitle { font-size: 11px; font-weight: 600; color: var(--light); margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.demo-ts { font-size: 10px; color: var(--muted); }
+.demo-ts-pill { display: inline-block; background: rgba(124,58,237,0.2); color: var(--light); border-radius: 4px; padding: 1px 6px; font-size: 9px; font-weight: 700; margin-right: 4px; font-family: 'Syne', sans-serif; }
+.demo-badge { font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+.badge-h { background: rgba(34,197,94,0.1); color: #4ade80; }
+.badge-m { background: rgba(245,158,11,0.1); color: #fbbf24; }
+
+/* ── STATS ── */
+.stats {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 48px 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--border);
+}
+.stat {
+  background: var(--black);
+  padding: 32px 28px;
+  text-align: center;
+}
+.stat-n {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px; font-weight: 800;
+  color: var(--light);
+  letter-spacing: -1px;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-n em { font-style: normal; color: var(--purple); }
+.stat-l { font-size: 12px; color: var(--muted); }
+
+/* ── FEATURES ── */
+.features {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 80px 48px;
+}
+.section-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.section-heading {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px; font-weight: 800;
+  color: var(--light);
+  letter-spacing: -1px;
+  margin-bottom: 48px;
+  line-height: 1.1;
+}
+.section-heading em { font-style: normal; color: var(--purple); }
+.feat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--border);
+}
+.feat {
+  background: var(--black);
+  padding: 28px 24px;
+  transition: background 0.15s;
+}
+.feat:hover { background: #050505; }
+.feat-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px; font-weight: 700;
+  color: var(--faint);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+.feat-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 15px; font-weight: 700;
+  color: var(--light);
+  margin-bottom: 8px;
+  letter-spacing: -0.2px;
+}
+.feat-desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ── HOW ── */
+.how {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 48px 80px;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--border);
+}
+.step {
+  background: var(--black);
+  padding: 28px 22px;
+}
+.step-n {
+  font-family: 'Syne', sans-serif;
+  font-size: 28px; font-weight: 800;
+  color: var(--purple);
+  opacity: 0.4;
+  margin-bottom: 14px;
+  line-height: 1;
+}
+.step-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px; font-weight: 700;
+  color: var(--light);
+  margin-bottom: 6px;
+}
+.step-desc { font-size: 12px; color: var(--muted); line-height: 1.6; }
+
+/* ── LIBRARY ── */
+.library {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 48px 80px;
+}
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--border);
+}
+.lib-item {
+  background: var(--black);
+  padding: 18px 16px;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  transition: background 0.15s;
+}
+.lib-item:hover { background: #050505; }
+.lib-title {
+  font-size: 12px; font-weight: 600;
+  color: var(--light);
+  line-height: 1.4;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.lib-sub { font-size: 10px; color: var(--faint); text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* ── CTA ── */
+.cta-section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 48px 100px;
+}
+.cta-box {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 64px 48px;
+  text-align: center;
+}
+.cta-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 36px; font-weight: 800;
+  color: var(--light);
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+.cta-sub { font-size: 14px; color: var(--muted); margin-bottom: 32px; }
+.cta-input-wrap {
+  display: flex;
+  max-width: 480px;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.cta-input-wrap:focus-within { border-color: rgba(124,58,237,0.4); }
+.cta-input {
+  flex: 1; background: none; border: none; outline: none;
+  color: var(--light);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  padding: 12px 16px;
+}
+.cta-input::placeholder { color: var(--faint); }
+.cta-go {
+  background: var(--purple); border: none;
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+  font-size: 13px; font-weight: 700;
+  padding: 12px 22px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.cta-go:hover { background: var(--light); color: #000; }
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 48px;
+  display: flex; align-items: center;
+  justify-content: space-between;
+}
+.foot-logo { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 800; color: var(--light); text-decoration: none; }
+.foot-copy { font-size: 12px; color: var(--faint); }
+
+/* ── DIVIDER ── */
+.div-line { border: none; border-top: 1px solid var(--border); margin: 0 48px; max-width: 960px; margin-left: auto; margin-right: auto; }
+
+/* ── SCROLL FADE ── */
+.fade { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.fade.in { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="home.html" class="logo">clupe</a>
+  <a href="#features" class="nav-link">Features</a>
+  <a href="#library" class="nav-link">Library</a>
+  <a href="index.html" class="nav-btn">Open App &rarr;</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <p class="hero-eyebrow fade">AI Video Search</p>
+    <h1 class="hero-title fade">Find any<br/>moment<br/><em>instantly.</em></h1>
+    <p class="hero-body fade">Type a question in plain language. Clupe searches every transcript in your library and returns the exact timestamp — powered by OpenAI embeddings and GPT-4o.</p>
+    <a href="index.html" class="hero-cta fade">
+      Start searching
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+
+  <div class="demo fade">
+    <div class="demo-bar">
+      <div class="demo-dots">
+        <span class="dot-r"></span>
+        <span class="dot-y"></span>
+        <span class="dot-g"></span>
+      </div>
+      <span class="demo-bar-title">clupe search</span>
+    </div>
+    <div class="demo-body">
+      <div class="demo-q">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        Why did Vijay Mallya flee India?
+      </div>
+      <div class="demo-rows">
+        <div class="demo-row">
+          <div class="demo-icon">🎬</div>
+          <div class="demo-info">
+            <div class="demo-vtitle">Vijay Mallya Scam Exposed</div>
+            <div class="demo-ts"><span class="demo-ts-pill">08:23</span>Loans defaulted, fled to UK</div>
+          </div>
+          <span class="demo-badge badge-h">High</span>
+        </div>
+        <div class="demo-row">
+          <div class="demo-icon">📺</div>
+          <div class="demo-info">
+            <div class="demo-vtitle">Vijay Mallya Scam Exposed</div>
+            <div class="demo-ts"><span class="demo-ts-pill">14:07</span>Kingfisher Airlines collapse</div>
+          </div>
+          <span class="demo-badge badge-m">Good</span>
+        </div>
+        <div class="demo-row">
+          <div class="demo-icon">💰</div>
+          <div class="demo-info">
+            <div class="demo-vtitle">Nirav Modi Scam</div>
+            <div class="demo-ts"><span class="demo-ts-pill">22:41</span>Bank fraud &amp; escape pattern</div>
+          </div>
+          <span class="demo-badge badge-m">Good</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats fade" style="margin-bottom:0">
+  <div class="stat">
+    <div class="stat-n" id="s-chunks">—</div>
+    <div class="stat-l">Transcript segments</div>
+  </div>
+  <div class="stat">
+    <div class="stat-n" id="s-videos">—</div>
+    <div class="stat-l">Videos indexed</div>
+  </div>
+  <div class="stat">
+    <div class="stat-n">&lt;<em>2s</em></div>
+    <div class="stat-l">Search response time</div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="features" id="features">
+  <p class="section-label fade">Features</p>
+  <h2 class="section-heading fade">Built for <em>precision.</em></h2>
+  <div class="feat-grid fade">
+    <div class="feat">
+      <div class="feat-num">01</div>
+      <div class="feat-title">Semantic Search</div>
+      <div class="feat-desc">Understands meaning, not just keywords. Ask anything naturally and it finds the right moment.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-num">02</div>
+      <div class="feat-title">Exact Timestamps</div>
+      <div class="feat-desc">Every result includes a precise timestamp so you jump directly to what you need.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-num">03</div>
+      <div class="feat-title">GPT-4o Answers</div>
+      <div class="feat-desc">Get a real written answer synthesized from the most relevant transcript segments.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-num">04</div>
+      <div class="feat-title">Full Library</div>
+      <div class="feat-desc">Search across every video at once, or filter to a specific one from the sidebar.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-num">05</div>
+      <div class="feat-title">Relevance Scores</div>
+      <div class="feat-desc">Each result is ranked by cosine similarity — you always see the best match first.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-num">06</div>
+      <div class="feat-title">Runs Locally</div>
+      <div class="feat-desc">Your transcripts stay on your machine. Only the search query touches OpenAI's API.</div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW -->
+<div class="how">
+  <p class="section-label fade">How it works</p>
+  <h2 class="section-heading fade">Four steps to <em>your answer.</em></h2>
+  <div class="steps fade">
+    <div class="step">
+      <div class="step-n">01</div>
+      <div class="step-title">You ask</div>
+      <div class="step-desc">Type any question in plain language about your videos.</div>
+    </div>
+    <div class="step">
+      <div class="step-n">02</div>
+      <div class="step-title">Embedded</div>
+      <div class="step-desc">OpenAI converts your question into a semantic meaning vector.</div>
+    </div>
+    <div class="step">
+      <div class="step-n">03</div>
+      <div class="step-title">Matched</div>
+      <div class="step-desc">ChromaDB finds the closest transcript chunks by vector similarity.</div>
+    </div>
+    <div class="step">
+      <div class="step-n">04</div>
+      <div class="step-title">Answered</div>
+      <div class="step-desc">GPT-4o writes a precise answer with timestamps from results.</div>
+    </div>
+  </div>
+</div>
+
+<!-- LIBRARY -->
+<div class="library" id="library">
+  <p class="section-label fade">Library</p>
+  <h2 class="section-heading fade">Your <em>video library.</em></h2>
+  <div class="lib-grid fade" id="lib-grid">
+    <div style="padding:20px;color:var(--faint);font-size:12px;grid-column:1/-1;">Loading&hellip;</div>
+  </div>
+  <p style="font-size:12px;color:var(--faint);margin-top:16px;text-align:right">
+    <a href="index.html" style="color:var(--muted);text-decoration:none;">View all in app &rarr;</a>
+  </p>
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="cta-box fade">
+    <h2 class="cta-title">Try it now.</h2>
+    <p class="cta-sub">Ask anything about your video library.</p>
+    <div class="cta-input-wrap">
+      <input class="cta-input" id="cta-q" type="text" placeholder="e.g. Why did Vijay Mallya flee India?" onkeydown="if(event.key==='Enter')go()"/>
+      <button class="cta-go" onclick="go()">Search</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <a href="home.html" class="foot-logo">clupe</a>
+  <span class="foot-copy">Built with OpenAI &amp; ChromaDB</span>
+</footer>
+
+<script>
+const API = 'http://localhost:5050/api';
+
+// Load live stats
+fetch(`${API}/health`).then(r=>r.json()).then(d=>{
+  document.getElementById('s-chunks').textContent = d.total_chunks?.toLocaleString() || '—';
+}).catch(()=>{});
+
+fetch(`${API}/videos`).then(r=>r.json()).then(d=>{
+  const videos = d.videos || [];
+  document.getElementById('s-videos').textContent = videos.length || '—';
+  renderLib(videos);
+}).catch(()=>{});
+
+function renderLib(videos) {
+  const grid = document.getElementById('lib-grid');
+  const show = videos.slice(0, 16);
+  if (!show.length) { grid.innerHTML = '<div style="padding:20px;color:var(--faint);font-size:12px;grid-column:1/-1;">No videos found.</div>'; return; }
+  grid.innerHTML = show.map(v => `
+    <a class="lib-item" href="index.html" onclick="sessionStorage.setItem('clupe_filter','${v.replace(/'/g,"\\'")}')">
+      <div class="lib-title">${escHtml(v)}</div>
+      <div class="lib-sub">Click to search</div>
+    </a>`).join('');
+}
+
+function go() {
+  const q = document.getElementById('cta-q').value.trim();
+  if (!q) { window.location.href = 'index.html'; return; }
+  sessionStorage.setItem('clupe_query', q);
+  window.location.href = 'index.html';
+}
+
+function escHtml(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+// Scroll fade-in
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

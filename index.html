@@ -3,16 +3,14 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Clupe — Search Inside Your Videos</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
+<title>Clupe &mdash; Search Inside Your Videos</title>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html, body {
-    height: 100vh;
-    max-height: 100vh;
-    overflow: hidden;
-  }
+  html, body { height: 100vh; max-height: 100vh; overflow: hidden; }
 
   :root {
     --bg:       #09090b;
@@ -27,594 +25,171 @@
     --accent-l: #8b5cf6;
     --accent-g: #a78bfa;
     --green:    #22c55e;
-    --amber:    #f59e0b;
-    --red:      #ef4444;
     --r:        12px;
     --header-h: 57px;
   }
 
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
-    display: flex;
-    flex-direction: column;
-  }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; display: flex; flex-direction: column; }
 
-  /* ── HEADER ── */
+  /* HEADER */
   header {
-    height: var(--header-h);
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    gap: 16px;
+    height: var(--header-h); flex-shrink: 0;
+    display: flex; align-items: center; gap: 16px;
     padding: 0 32px;
     border-bottom: 1px solid var(--border);
     background: rgba(9,9,11,0.95);
     backdrop-filter: blur(12px);
     z-index: 50;
   }
-  .logo {
-    font-family: 'Syne', sans-serif;
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    background: linear-gradient(135deg, #a78bfa, #7c3aed);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-  .header-badge {
-    font-size: 11px;
-    padding: 3px 10px;
-    border-radius: 99px;
-    background: rgba(124,58,237,0.15);
-    border: 1px solid rgba(124,58,237,0.3);
-    color: var(--accent-g);
-  }
+  .logo { font-family: 'Syne', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; background: linear-gradient(135deg, #a78bfa, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-decoration: none; cursor: pointer; }
+  .header-badge { font-size: 11px; padding: 3px 10px; border-radius: 99px; background: rgba(124,58,237,0.15); border: 1px solid rgba(124,58,237,0.3); color: var(--accent-g); }
   .header-right { margin-left: auto; display: flex; align-items: center; gap: 12px; }
-  .db-status {
-    font-size: 12px;
-    color: var(--green);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .db-status::before {
-    content: '';
-    width: 7px; height: 7px;
-    border-radius: 50%;
-    background: var(--green);
-    box-shadow: 0 0 6px var(--green);
-  }
+  .db-status { font-size: 12px; color: var(--green); display: flex; align-items: center; gap: 6px; }
+  .db-status::before { content:''; width:7px; height:7px; border-radius:50%; background:var(--green); box-shadow:0 0 6px var(--green); }
 
-  /* ── LAYOUT ── */
-  .layout {
-    display: flex;
-    flex: 1;
-    height: calc(100vh - var(--header-h));
-    overflow: hidden;
-  }
+  /* LAYOUT */
+  .layout { display: flex; flex: 1; height: calc(100vh - var(--header-h)); overflow: hidden; }
 
-  /* ── SIDEBAR ── */
-  .sidebar {
-    width: 256px;
-    flex-shrink: 0;
-    border-right: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    overflow: hidden;
-  }
-  .sidebar-header {
-    flex-shrink: 0;
-    padding: 16px;
-    border-bottom: 1px solid var(--border);
-  }
-  .sidebar-label {
-    font-size: 10px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-    color: var(--muted);
-    margin-bottom: 10px;
-  }
-  .search-sidebar {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--card);
-    border: 1px solid var(--border2);
-    border-radius: 8px;
-    padding: 7px 10px;
-  }
-  .search-sidebar input {
-    background: none;
-    border: none;
-    outline: none;
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
-    font-size: 12px;
-    width: 100%;
-  }
+  /* SIDEBAR */
+  .sidebar { width: 256px; flex-shrink: 0; border-right: 1px solid var(--border); display: flex; flex-direction: column; height: 100%; overflow: hidden; }
+  .sidebar-header { flex-shrink: 0; padding: 16px; border-bottom: 1px solid var(--border); }
+  .sidebar-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin-bottom: 10px; }
+  .search-sidebar { display: flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--border2); border-radius: 8px; padding: 7px 10px; }
+  .search-sidebar input { background: none; border: none; outline: none; color: var(--text); font-family: 'Inter', sans-serif; font-size: 12px; width: 100%; }
   .search-sidebar input::placeholder { color: var(--muted); }
-  .video-list {
-    flex: 1;
-    overflow-y: auto;
-    padding: 8px;
-    min-height: 0;
-  }
+  .video-list { flex: 1; overflow-y: auto; padding: 8px; min-height: 0; }
   .video-list::-webkit-scrollbar { width: 3px; }
   .video-list::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
-  .video-item {
-    padding: 8px 10px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 12px;
-    color: var(--muted);
-    transition: all 0.15s;
-    line-height: 1.4;
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    border: 1px solid transparent;
-  }
+  .video-item { padding: 8px 10px; border-radius: 8px; cursor: pointer; font-size: 12px; color: var(--muted); transition: all 0.15s; line-height: 1.4; display: flex; align-items: flex-start; gap: 8px; border: 1px solid transparent; }
   .video-item:hover { background: var(--card); color: var(--text); }
-  .video-item.active {
-    background: rgba(124,58,237,0.12);
-    color: var(--accent-g);
-    border-color: rgba(124,58,237,0.25);
-  }
-  .video-dot {
-    width: 5px; height: 5px;
-    border-radius: 50%;
-    background: var(--muted2);
-    margin-top: 5px;
-    flex-shrink: 0;
-  }
+  .video-item.active { background: rgba(124,58,237,0.12); color: var(--accent-g); border-color: rgba(124,58,237,0.25); }
+  .video-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--muted2); margin-top: 5px; flex-shrink: 0; }
   .video-item.active .video-dot { background: var(--accent-g); }
 
-  /* ── MAIN ── */
-  .main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    overflow: hidden;
-    min-width: 0;
-  }
+  /* MAIN */
+  .main { flex: 1; display: flex; flex-direction: column; height: 100%; overflow: hidden; min-width: 0; }
 
-  /* ── RESULTS AREA ── */
-  .results-area {
-    flex: 1;
-    overflow-y: auto;
-    padding: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    min-height: 0;
-  }
+  /* RESULTS AREA */
+  .results-area { flex: 1; overflow-y: auto; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; min-height: 0; }
   .results-area::-webkit-scrollbar { width: 3px; }
   .results-area::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
 
-  /* ── HERO ── */
-  .hero {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 40px 24px;
-    text-align: center;
-    min-height: 0;
-  }
-  .hero-icon {
-    width: 64px; height: 64px;
-    border-radius: 18px;
-    background: rgba(124,58,237,0.15);
-    border: 1px solid rgba(124,58,237,0.25);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 24px;
-    font-size: 28px;
-  }
-  .hero h1 {
-    font-family: 'Syne', sans-serif;
-    font-size: 36px;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    margin-bottom: 12px;
-    line-height: 1.15;
-  }
-  .hero h1 span {
-    background: linear-gradient(135deg, #a78bfa, #7c3aed);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-  }
-  .hero p {
-    font-size: 15px;
-    color: var(--muted);
-    max-width: 420px;
-    line-height: 1.7;
-    margin-bottom: 32px;
-  }
-  .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    justify-content: center;
-    max-width: 560px;
-  }
-  .chip {
-    background: var(--card);
-    border: 1px solid var(--border2);
-    border-radius: 99px;
-    padding: 7px 16px;
-    font-size: 12px;
-    color: var(--muted);
-    cursor: pointer;
-    transition: all 0.15s;
-  }
-  .chip:hover {
-    border-color: rgba(124,58,237,0.4);
-    color: var(--accent-g);
-    background: rgba(124,58,237,0.08);
-  }
+  /* HERO */
+  .hero { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px; text-align: center; min-height: 0; }
+  .hero-icon { width: 64px; height: 64px; border-radius: 18px; background: rgba(124,58,237,0.15); border: 1px solid rgba(124,58,237,0.25); display: flex; align-items: center; justify-content: center; margin-bottom: 24px; font-size: 28px; }
+  .hero h1 { font-family: 'Syne', sans-serif; font-size: 36px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 12px; line-height: 1.15; }
+  .hero h1 span { background: linear-gradient(135deg, #a78bfa, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero p { font-size: 15px; color: var(--muted); max-width: 420px; line-height: 1.7; margin-bottom: 32px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 560px; }
+  .chip { background: var(--card); border: 1px solid var(--border2); border-radius: 99px; padding: 7px 16px; font-size: 12px; color: var(--muted); cursor: pointer; transition: all 0.15s; }
+  .chip:hover { border-color: rgba(124,58,237,0.4); color: var(--accent-g); background: rgba(124,58,237,0.08); }
 
-  /* ── ANSWER CARD ── */
-  .answer-card {
-    background: linear-gradient(135deg, rgba(124,58,237,0.1), rgba(124,58,237,0.04));
-    border: 1px solid rgba(124,58,237,0.25);
-    border-radius: var(--r);
-    padding: 20px;
-    flex-shrink: 0;
-  }
-  .answer-top {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 12px;
-  }
-  .answer-tag {
-    font-size: 10px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--accent-g);
-    background: rgba(124,58,237,0.15);
-    padding: 3px 8px;
-    border-radius: 4px;
-  }
+  /* ANSWER CARD */
+  .answer-card { background: linear-gradient(135deg, rgba(124,58,237,0.1), rgba(124,58,237,0.04)); border: 1px solid rgba(124,58,237,0.25); border-radius: var(--r); padding: 18px; align-self: flex-start; max-width: 100%; }
+  .answer-top { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .answer-tag { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-g); background: rgba(124,58,237,0.15); padding: 3px 8px; border-radius: 4px; }
   .answer-model { font-size: 11px; color: var(--muted); margin-left: auto; }
-  .answer-text {
-    font-size: 14px;
-    line-height: 1.8;
-    color: rgba(250,250,250,0.88);
-    white-space: pre-wrap;
-  }
+  .answer-text { font-size: 13px; line-height: 1.8; color: rgba(250,250,250,0.88); white-space: pre-wrap; }
 
-  /* ── SECTION LABEL ── */
-  .section-label {
-    font-size: 11px;
-    color: var(--muted);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
-  }
-  .section-label::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-  }
+  /* SECTION LABEL */
+  .section-label { font-size: 11px; color: var(--muted); display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
 
-  /* ── RESULT CARD ── */
-  .result-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: var(--r);
-    overflow: hidden;
-    flex-shrink: 0;
-    transition: border-color 0.15s;
-  }
+  /* RESULT CARD — horizontal layout */
+  .result-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; flex-shrink: 0; display: flex; align-items: stretch; transition: border-color 0.15s; }
   .result-card:hover { border-color: var(--border2); }
 
-  /* ── YOUTUBE EMBED ── */
-  .video-embed-wrap {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: #000;
-    overflow: hidden;
-  }
-  .video-embed-wrap iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-    display: block;
-  }
+  /* Thumbnail */
+  .result-left { padding: 12px 0 12px 12px; flex-shrink: 0; }
+  .video-thumb-wrap { position: relative; width: 160px; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; background: #111; cursor: pointer; flex-shrink: 0; }
+  .video-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.85; transition: opacity 0.2s; }
+  .video-thumb-wrap:hover img { opacity: 1; }
+  .thumb-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.22); transition: background 0.2s; }
+  .video-thumb-wrap:hover .thumb-play { background: rgba(0,0,0,0.05); }
+  .thumb-play-btn { width: 32px; height: 32px; border-radius: 50%; background: rgba(124,58,237,0.9); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(124,58,237,0.5); transition: transform 0.15s; }
+  .video-thumb-wrap:hover .thumb-play-btn { transform: scale(1.1); }
+  .ts-overlay { position: absolute; bottom: 5px; left: 5px; background: rgba(0,0,0,0.82); backdrop-filter: blur(4px); border-radius: 4px; padding: 2px 6px; font-family: 'Syne', sans-serif; font-size: 10px; font-weight: 700; color: #fff; pointer-events: none; z-index: 2; }
 
-  /* timestamp pill overlay on top-left of video */
-  .ts-overlay {
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    background: rgba(0,0,0,0.75);
-    backdrop-filter: blur(4px);
-    border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-family: 'Syne', sans-serif;
-    font-size: 13px;
-    font-weight: 700;
-    color: #fff;
-    pointer-events: none;
-    z-index: 2;
-  }
+  /* Score badge — inline in meta row, NOT on thumbnail */
+  .score-badge { display: inline-block; border-radius: 4px; padding: 1px 6px; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; vertical-align: middle; }
+  .score-high { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
+  .score-mid  { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(245,158,11,0.3); }
+  .score-low  { background: rgba(239,68,68,0.15);  color: #f87171; border: 1px solid rgba(239,68,68,0.3); }
 
-  /* score badge overlay on top-right */
-  .score-overlay {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-size: 11px;
-    font-weight: 600;
-    pointer-events: none;
-    z-index: 2;
-  }
-  .score-high { background: rgba(34,197,94,0.85);  color: #fff; }
-  .score-mid  { background: rgba(245,158,11,0.85); color: #fff; }
-  .score-low  { background: rgba(239,68,68,0.8);   color: #fff; }
+  /* Right info panel */
+  .result-right { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 12px 14px; }
+  .result-meta-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+  .result-title-text { font-size: 13px; font-weight: 600; color: var(--text); line-height: 1.35; }
+  .result-ts-label { font-size: 11px; color: var(--muted); font-family: 'Syne', sans-serif; font-weight: 600; white-space: nowrap; flex-shrink: 0; display: flex; align-items: center; gap: 5px; }
+  .result-ts-time { color: var(--accent-g); }
+  .result-transcript { font-size: 12px; color: var(--muted); line-height: 1.6; flex: 1; margin-bottom: 8px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .result-footer { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 
-  /* ── RESULT META (below video) ── */
-  .result-meta-row {
-    padding: 12px 16px 8px;
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  .result-title-text {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--text);
-    line-height: 1.4;
-  }
-  .result-ts-label {
-    font-size: 11px;
-    color: var(--accent-g);
-    font-family: 'Syne', sans-serif;
-    font-weight: 600;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .result-transcript {
-    padding: 0 16px 12px;
-    font-size: 12px;
-    color: var(--muted);
-    line-height: 1.65;
-    border-bottom: 1px solid var(--border);
-  }
-
-  /* ── RESULT FOOTER ── */
-  .result-footer {
-    padding: 10px 16px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(255,255,255,0.01);
-  }
-  .btn {
-    font-family: 'Inter', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
-    padding: 5px 12px;
-    border-radius: 6px;
-    border: 1px solid var(--border2);
-    cursor: pointer;
-    transition: all 0.15s;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    text-decoration: none;
-    color: var(--muted);
-    background: transparent;
-  }
+  /* BUTTONS */
+  .btn { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 500; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border2); cursor: pointer; transition: all 0.15s; display: flex; align-items: center; gap: 5px; text-decoration: none; color: var(--muted); background: transparent; }
   .btn:hover { background: rgba(255,255,255,0.05); color: var(--text); }
-  .btn-yt {
-    background: rgba(255,0,0,0.1);
-    border-color: rgba(255,0,0,0.25);
-    color: #ff6b6b;
-  }
-  .btn-yt:hover { background: rgba(255,0,0,0.18); color: #ff4444; }
+  .btn-yt { background: rgba(255,0,0,0.08); border-color: rgba(255,0,0,0.2); color: #f87171; }
+  .btn-yt:hover { background: rgba(255,0,0,0.15); color: #ff4444; }
 
-  /* no-video fallback */
-  .no-video-placeholder {
-    width: 100%;
-    aspect-ratio: 16/9;
-    background: #0f0f11;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    color: var(--muted2);
-    font-size: 13px;
-  }
-  .no-video-placeholder a {
-    color: var(--accent-g);
-    text-decoration: none;
-    font-weight: 500;
-  }
-  .no-video-placeholder a:hover {
-    text-decoration: underline;
-  }
-
-  /* ── SEARCH BAR ── */
-  .searchbar-wrap {
-    flex-shrink: 0;
-    padding: 16px 24px;
-    border-top: 1px solid var(--border);
-    background: var(--bg);
-  }
-  .filter-row {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 10px;
-    font-size: 12px;
-    color: var(--muted);
-  }
+  /* SEARCH BAR */
+  .searchbar-wrap { flex-shrink: 0; padding: 14px 24px; border-top: 1px solid var(--border); background: var(--bg); }
+  .filter-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 12px; color: var(--muted); }
   .filter-row span { flex-shrink: 0; }
-  .active-filter {
-    background: rgba(124,58,237,0.15);
-    border: 1px solid rgba(124,58,237,0.3);
-    color: var(--accent-g);
-    border-radius: 6px;
-    padding: 3px 10px;
-    font-size: 11px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .active-filter button {
-    background: none;
-    border: none;
-    color: var(--accent-g);
-    cursor: pointer;
-    font-size: 13px;
-    line-height: 1;
-    padding: 0;
-  }
-  .searchbar {
-    display: flex;
-    gap: 8px;
-    background: var(--card);
-    border: 1px solid var(--border2);
-    border-radius: var(--r);
-    padding: 4px 4px 4px 16px;
-    align-items: center;
-    transition: border-color 0.2s;
-  }
+  .active-filter { background: rgba(124,58,237,0.15); border: 1px solid rgba(124,58,237,0.3); color: var(--accent-g); border-radius: 6px; padding: 3px 10px; font-size: 11px; display: flex; align-items: center; gap: 6px; }
+  .active-filter button { background: none; border: none; color: var(--accent-g); cursor: pointer; font-size: 13px; line-height: 1; padding: 0; }
+  .searchbar { display: flex; gap: 8px; background: var(--card); border: 1px solid var(--border2); border-radius: var(--r); padding: 4px 4px 4px 16px; align-items: center; transition: border-color 0.2s; }
   .searchbar:focus-within { border-color: rgba(124,58,237,0.5); }
-  .searchbar input {
-    flex: 1;
-    background: none;
-    border: none;
-    outline: none;
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
-    font-size: 14px;
-    padding: 8px 0;
-  }
+  .searchbar input { flex: 1; background: none; border: none; outline: none; color: var(--text); font-family: 'Inter', sans-serif; font-size: 14px; padding: 8px 0; }
   .searchbar input::placeholder { color: var(--muted); }
-  .ask-btn {
-    background: var(--accent);
-    border: none;
-    border-radius: 9px;
-    color: #fff;
-    font-family: 'Syne', sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 10px 20px;
-    cursor: pointer;
-    transition: all 0.15s;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    white-space: nowrap;
-  }
+  .ask-btn { background: var(--accent); border: none; border-radius: 9px; color: #fff; font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 600; padding: 10px 20px; cursor: pointer; transition: all 0.15s; display: flex; align-items: center; gap: 7px; white-space: nowrap; }
   .ask-btn:hover { background: var(--accent-l); }
   .ask-btn:active { transform: scale(0.97); }
   .ask-btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
 
-  /* ── LOADING ── */
-  .loading-wrap {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex: 1;
-    gap: 16px;
-    color: var(--muted);
-    font-size: 14px;
-    min-height: 200px;
-  }
-  .spinner {
-    width: 32px; height: 32px;
-    border: 2px solid var(--border2);
-    border-top-color: var(--accent-l);
-    border-radius: 50%;
-    animation: spin 0.75s linear infinite;
-  }
+  /* LOADING */
+  .loading-wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; flex: 1; gap: 16px; color: var(--muted); font-size: 14px; min-height: 200px; }
+  .spinner { width: 32px; height: 32px; border: 2px solid var(--border2); border-top-color: var(--accent-l); border-radius: 50%; animation: spin 0.75s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
   .loading-steps { display: flex; flex-direction: column; gap: 6px; align-items: center; }
   .loading-step { font-size: 12px; color: var(--muted2); opacity: 0; transition: opacity 0.4s; }
   .loading-step.active { color: var(--accent-g); opacity: 1; }
+  .empty-state { text-align: center; padding: 40px; color: var(--muted); font-size: 14px; }
 
-  .empty-state {
-    text-align: center;
-    padding: 40px;
-    color: var(--muted);
-    font-size: 14px;
-  }
-
-  /* ── TOAST ── */
-  .toast {
-    position: fixed;
-    bottom: 24px;
-    left: 50%;
-    transform: translateX(-50%) translateY(80px);
-    background: var(--card);
-    border: 1px solid var(--border2);
-    border-radius: 10px;
-    padding: 12px 20px;
-    font-size: 13px;
-    color: var(--text);
-    transition: transform 0.3s;
-    z-index: 100;
-    white-space: nowrap;
-  }
+  /* TOAST */
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); background: var(--card); border: 1px solid var(--border2); border-radius: 10px; padding: 12px 20px; font-size: 13px; color: var(--text); transition: transform 0.3s; z-index: 100; white-space: nowrap; }
   .toast.show { transform: translateX(-50%) translateY(0); }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">clupe</div>
+  <a href="home.html" class="logo">clupe</a>
   <span class="header-badge">AI Video Search</span>
   <div class="header-right">
-    <div class="db-status" id="db-status">Loading…</div>
+    <div class="db-status" id="db-status">Loading&hellip;</div>
   </div>
 </header>
 
 <div class="layout">
-
-  <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="sidebar-header">
       <div class="sidebar-label">Video Library</div>
       <div class="search-sidebar">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#71717a;flex-shrink:0"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <input id="sidebar-search" type="text" placeholder="Filter videos…" oninput="filterVideos(this.value)"/>
+        <input id="sidebar-search" type="text" placeholder="Filter videos&hellip;" oninput="filterVideos(this.value)"/>
       </div>
     </div>
     <div class="video-list" id="video-list">
-      <div style="padding:16px;font-size:12px;color:#52525b">Loading videos…</div>
+      <div style="padding:16px;font-size:12px;color:#52525b">Loading videos&hellip;</div>
     </div>
   </aside>
 
-  <!-- MAIN -->
   <div class="main">
-
     <div class="results-area" id="results-area">
       <div class="hero">
-        <div class="hero-icon">🔍</div>
+        <div class="hero-icon">&#128269;</div>
         <h1>Ask anything about your<br/><span>video library</span></h1>
-        <p>Clupe finds the exact moment in your videos and plays it for you — no scrubbing required.</p>
+        <p>Clupe finds the exact moment in your videos and shows you exactly where to watch it.</p>
         <div class="chips">
           <span class="chip" onclick="useChip(this)">Why did Vijay Mallya flee India?</span>
           <span class="chip" onclick="useChip(this)">How did Nirav Modi commit the PNB scam?</span>
@@ -628,27 +203,23 @@
       </div>
     </div>
 
-    <!-- SEARCH BAR -->
     <div class="searchbar-wrap">
       <div class="filter-row" id="filter-row" style="display:none">
         <span>Searching in:</span>
         <div class="active-filter">
           <span id="active-filter-name"></span>
-          <button onclick="clearFilter()">✕</button>
+          <button onclick="clearFilter()">&#x2715;</button>
         </div>
       </div>
       <div class="searchbar">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:#71717a;flex-shrink:0"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <input id="query-input" type="text"
-               placeholder="Ask a question about your videos…"
-               onkeydown="if(event.key==='Enter') doSearch()"/>
+        <input id="query-input" type="text" placeholder="Ask a question about your videos&hellip;" onkeydown="if(event.key==='Enter') doSearch()"/>
         <button class="ask-btn" id="ask-btn" onclick="doSearch()">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           Ask
         </button>
       </div>
     </div>
-
   </div>
 </div>
 
@@ -656,8 +227,11 @@
 
 <script>
 const API = 'http://localhost:5050/api';
-let allVideos    = [];
+let allVideos = [];
 let activeFilter = null;
+
+// Store YouTube URLs by result index — avoids HTML-escaping breaking the URL
+const ytUrls = {};
 
 async function init() {
   try {
@@ -681,13 +255,15 @@ function renderVideoList(videos) {
     el.innerHTML = '<div style="padding:16px;font-size:12px;color:#52525b">No videos found</div>';
     return;
   }
-  el.innerHTML = videos.map(v => `
+  el.innerHTML = videos.map((v, i) => `
     <div class="video-item ${activeFilter === v ? 'active' : ''}"
-         onclick="setFilter('${v.replace(/'/g, "\\'")}')">
+         onclick="setFilter(${i})">
       <div class="video-dot"></div>
-      <span>${v}</span>
+      <span>${escHtml(v)}</span>
     </div>
   `).join('');
+  // store titles so setFilter can look them up by index
+  window._videoTitles = videos;
 }
 
 function filterVideos(query) {
@@ -695,18 +271,34 @@ function filterVideos(query) {
   renderVideoList(filtered);
 }
 
-function setFilter(title) {
+function setFilter(idx) {
+  const title = (window._videoTitles || allVideos)[idx];
   activeFilter = title;
-  renderVideoList(allVideos);
+  renderVideoList(window._videoTitles || allVideos);
   document.getElementById('filter-row').style.display = 'flex';
   document.getElementById('active-filter-name').textContent = title;
-  showToast(`🎯 Searching only in: ${title}`);
+  showToast('Searching only in: ' + title);
 }
 
 function clearFilter() {
   activeFilter = null;
   renderVideoList(allVideos);
   document.getElementById('filter-row').style.display = 'none';
+}
+
+function openResult(idx) {
+  const url = ytUrls[idx];
+  if (url) window.open(url, '_blank', 'noopener');
+}
+
+function filterByResult(idx) {
+  const title = ytUrls['title_' + idx];
+  if (!title) return;
+  activeFilter = title;
+  renderVideoList(allVideos);
+  document.getElementById('filter-row').style.display = 'flex';
+  document.getElementById('active-filter-name').textContent = title;
+  showToast('Searching only in: ' + title);
 }
 
 async function doSearch() {
@@ -717,16 +309,17 @@ async function doSearch() {
   const btn  = document.getElementById('ask-btn');
   const area = document.getElementById('results-area');
 
+  input.value = '';  // clear immediately after submit
   btn.disabled = true;
-  btn.innerHTML = '<div class="spinner" style="width:16px;height:16px;border-width:2px;margin:0"></div> Searching…';
+  btn.innerHTML = '<div class="spinner" style="width:16px;height:16px;border-width:2px;margin:0"></div> Searching&hellip;';
 
   area.innerHTML = `
     <div class="loading-wrap">
       <div class="spinner"></div>
       <div class="loading-steps">
-        <div class="loading-step active" id="ls1">🔎 Embedding your question with OpenAI…</div>
-        <div class="loading-step"        id="ls2">🗄️ Searching transcript chunks…</div>
-        <div class="loading-step"        id="ls3">🤖 Asking GPT-4o to write the answer…</div>
+        <div class="loading-step active" id="ls1">Embedding your question&hellip;</div>
+        <div class="loading-step"        id="ls2">Searching transcript chunks&hellip;</div>
+        <div class="loading-step"        id="ls3">Writing the answer with GPT-4o&hellip;</div>
       </div>
     </div>`;
 
@@ -734,14 +327,17 @@ async function doSearch() {
   setTimeout(() => document.getElementById('ls3')?.classList.add('active'), 1800);
 
   try {
+    const body = { question };
+    if (activeFilter) body.video_title = activeFilter;
+
     const resp = await fetch(`${API}/ask`, {
       method:  'POST',
       headers: { 'Content-Type': 'application/json' },
-      body:    JSON.stringify({ question, video_title: activeFilter || undefined })
+      body:    JSON.stringify(body)
     });
     renderResults(question, await resp.json());
   } catch(e) {
-    area.innerHTML = `<div class="empty-state">❌ Could not connect to the Clupe API.<br/>Make sure <code>python app.py</code> is running.</div>`;
+    area.innerHTML = `<div class="empty-state">Could not connect to the Clupe API.<br/>Make sure <code>python app.py</code> is running.</div>`;
   }
 
   btn.disabled = false;
@@ -751,72 +347,65 @@ async function doSearch() {
 function renderResults(question, data) {
   const area = document.getElementById('results-area');
   const { answer, results } = data;
+
+  // Clear stored URLs from previous search
+  Object.keys(ytUrls).forEach(k => delete ytUrls[k]);
+
   let html = '';
 
   // Question echo
-  html += `<div style="display:flex;align-items:center;gap:10px;padding:4px 0;flex-shrink:0">
+  html += `<div style="display:flex;align-items:center;gap:10px;padding:2px 0;flex-shrink:0">
     <div style="font-size:12px;color:#71717a">You asked:</div>
-    <div style="font-size:14px;font-weight:500">${escHtml(question)}</div>
+    <div style="font-size:13px;font-weight:500">${escHtml(question)}</div>
   </div>`;
 
   // AI Answer
   html += `<div class="answer-card">
     <div class="answer-top">
-      <span class="answer-tag">✦ AI Answer</span>
+      <span class="answer-tag">AI Answer</span>
       <span class="answer-model">GPT-4o + OpenAI Embeddings</span>
     </div>
     <div class="answer-text">${escHtml(answer)}</div>
   </div>`;
 
   if (results && results.length) {
-    html += `<div class="section-label">${results.length} relevant video clips found</div>`;
+    html += `<div class="section-label">${results.length} relevant clip${results.length !== 1 ? 's' : ''} found</div>`;
 
     results.forEach((r, i) => {
       const sc = r.score > 0.7 ? 'score-high' : r.score > 0.5 ? 'score-mid' : 'score-low';
-      const sl = r.score > 0.7 ? '▲ High match' : r.score > 0.5 ? '~ Good match' : '↓ Partial';
+      const sl = r.score > 0.7 ? 'High' : r.score > 0.5 ? 'Good' : 'Partial';
 
-      // Build the video section — YouTube embed or fallback
-      let videoSection = '';
-      if (r.embed_url) {
-        videoSection = `
-          <div class="video-embed-wrap" id="video-wrap-${i}">
-            <iframe
-              src="${r.embed_url}"
-              title="${escHtml(r.video_title)}"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen
-              loading="lazy"
-              onload="checkVideoEmbed(${i}, '${r.youtube_url}', '${escHtml(r.video_title)}')">
-            </iframe>
-            <div class="ts-overlay">▶ ${r.start_label}</div>
-            <div class="score-overlay ${sc}">${sl}</div>
-          </div>`;
-      } else {
-        videoSection = `
-          <div class="no-video-placeholder">
-            <span style="font-size:28px">🎬</span>
-            <span>No YouTube URL found for this video</span>
-          </div>`;
-      }
+      // Store raw URL — never put it inside HTML attributes to avoid escaping issues
+      ytUrls[i] = r.youtube_url || '';
+      ytUrls['title_' + i] = r.video_title || '';
+
+      // Thumbnail — use background-image so no "unavailable" text ever shows
+      const thumbId = r.youtube_id || '';
+      const bgStyle = thumbId
+        ? `background-image:url('https://img.youtube.com/vi/${thumbId}/mqdefault.jpg');background-size:cover;background-position:center;`
+        : 'background:#1a1a1f;';
+
+      const thumbHtml = `<div class="video-thumb-wrap" style="${bgStyle}" onclick="openResult(${i})">
+          <div class="thumb-play">
+            <div class="thumb-play-btn">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+            </div>
+          </div>
+          <div class="ts-overlay">&#9654; ${r.start_label}</div>
+        </div>`;
 
       html += `
         <div class="result-card">
-          ${videoSection}
-          <div class="result-meta-row">
-            <div class="result-title-text">${escHtml(r.video_title)}</div>
-            <div class="result-ts-label">${r.start_label} → ${r.end_label}</div>
-          </div>
-          <div class="result-transcript">"${escHtml(r.text)}"</div>
-          <div class="result-footer">
-            ${r.youtube_url ? `<a class="btn btn-yt" href="${r.youtube_url}" target="_blank">
-              ▶ Open on YouTube at ${r.start_label}
-            </a>` : ''}
-            <button class="btn" onclick="copyTimestamp('${escHtml(r.video_title)}', '${r.start_label}')">
-              📋 Copy timestamp
-            </button>
-            <button class="btn" onclick="setFilter('${r.video_title.replace(/'/g, "\\'")}')">
-              🎯 Search this video
-            </button>
+          <div class="result-left">${thumbHtml}</div>
+          <div class="result-right">
+            <div class="result-meta-row">
+              <div class="result-title-text">${escHtml(r.video_title)}</div>
+              <div class="result-ts-label">
+                <span class="score-badge ${sc}">${sl}</span>
+                <span class="result-ts-time">${r.start_label} &rarr; ${r.end_label}</span>
+              </div>
+            </div>
+            <div class="result-transcript">${escHtml(r.text)}</div>
           </div>
         </div>`;
     });
@@ -828,50 +417,26 @@ function renderResults(question, data) {
   area.scrollTop = 0;
 }
 
-function checkVideoEmbed(index, youtubeUrl, videoTitle) {
-  setTimeout(() => {
-    const iframe = document.querySelector(`#video-wrap-${index} iframe`);
-    if (iframe) {
-      try {
-        // Check if iframe content is accessible and shows error
-        const iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
-        if (iframeDoc.title && iframeDoc.title.includes('unavailable')) {
-          showVideoFallback(index, youtubeUrl, videoTitle);
-        }
-      } catch (e) {
-        // Cross-origin error is normal, but we can check if iframe failed to load
-        iframe.addEventListener('error', () => {
-          showVideoFallback(index, youtubeUrl, videoTitle);
-        });
-      }
-    }
-  }, 3000); // Give it 3 seconds to load
-}
-
-function showVideoFallback(index, youtubeUrl, videoTitle) {
-  const wrap = document.querySelector(`#video-wrap-${index}`);
-  if (wrap) {
-    wrap.innerHTML = `
-      <div class="no-video-placeholder">
-        <span style="font-size:28px">🎬</span>
-        <span>Video embedding disabled by YouTube</span>
-        <a href="${youtubeUrl}" target="_blank">Watch on YouTube</a>
-      </div>
-    `;
-  }
+function copyTimestamp(idx) {
+  const url = ytUrls[idx];
+  if (!url) return;
+  navigator.clipboard.writeText(url);
+  showToast('Link copied!');
 }
 
 function useChip(el) {
   document.getElementById('query-input').value = el.textContent;
   doSearch();
 }
+
 function escHtml(str) {
-  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
 }
-function copyTimestamp(title, ts) {
-  navigator.clipboard.writeText(`${title} — ${ts}`);
-  showToast(`✅ Copied: ${title} — ${ts}`);
-}
+
 function showToast(msg) {
   const t = document.getElementById('toast');
   t.textContent = msg;
@@ -880,6 +445,23 @@ function showToast(msg) {
 }
 
 init();
+
+// Auto-search if redirected from home page
+window.addEventListener('load', () => {
+  const q = sessionStorage.getItem('clupe_query');
+  const f = sessionStorage.getItem('clupe_filter');
+  if (f) {
+    sessionStorage.removeItem('clupe_filter');
+    activeFilter = f;
+    document.getElementById('filter-row').style.display = 'flex';
+    document.getElementById('active-filter-name').textContent = f;
+  }
+  if (q) {
+    sessionStorage.removeItem('clupe_query');
+    document.getElementById('query-input').value = q;
+    doSearch();
+  }
+});
 </script>
 </body>
 </html>
