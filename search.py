@@ -105,9 +105,9 @@ class ClupeSearch:
             if vt not in seen_videos or item['score'] > seen_videos[vt]['score']:
                 seen_videos[vt] = item
 
-        # Sort by score descending, return top 3 unique videos
+        # Sort by score descending, return only the single best match
         unique = sorted(seen_videos.values(), key=lambda x: x['score'], reverse=True)
-        return unique[:3]
+        return unique[:1]
 
     def list_videos(self) -> list[str]:
         results = self.collection.get(include=["metadatas"])
